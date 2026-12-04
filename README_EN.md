@@ -19,6 +19,7 @@ Project page: <https://github.com/TinyParts/NanoMig-Webradio>
   2 minutes without input; mouse, key or wheel brings the radio back, key `U` starts it at once)
 - **Favourites** (star at the right of each station row, "favourites only" filter, key `F` / `L`) and a **light/dark theme** (key `T`, full-screen UI only);
   the Pico remembers both in `Radio.ini` on the SD card
+- **Note:** standby clock, favourites and theme are only available in the **standalone full-screen radio**. In the Workbench window the program shows the time in the window title and is otherwise unchanged.
 - **Wiring plan** for the breadboard (Pico, Tang Nano, joystick ports, drive buzzer): [docs/Verkabelung.md](docs/Verkabelung.md)
 - **Two modes:** window on Workbench, or **standalone radio** (insert the disk, select the configuration, it plays, no Workbench)
   with a full-screen UI (640x256, 16 colors, country badges, colored level meter)

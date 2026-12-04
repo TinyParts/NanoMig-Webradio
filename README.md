@@ -18,6 +18,7 @@ Projektseite: <https://github.com/TinyParts/NanoMig-Webradio>
   Pegelanzeige, Lautstärke, Mute, Mono/Stereo, Anzahl der Sender, Uhrzeit in der Kopfleiste und eine Standby-Uhr
   (große Uhr mit Datum, Sender und Titel nach 2 Minuten ohne Bedienung)
 - **Lieblinge** (Stern am Sender, Filter „nur Lieblinge“) und **helles/dunkles Thema**; der Pico merkt sich beides in `Radio.ini` auf der SD-Karte
+- **Hinweis:** Standby-Uhr, Lieblinge und Thema gibt es nur im **eigenständigen Vollbild-Radio**. Im Fenster auf der Workbench zeigt das Programm die Uhrzeit im Fenstertitel, sonst bleibt es wie bisher.
 - **Schaltplan** für das Steckbrett (Pico, Tang Nano, Joystick-Ports, Laufwerk-Summer): [docs/Verkabelung.md](docs/Verkabelung.md)
 - **Zwei Darstellungen:** als Fenster auf der Workbench, oder als **eigenständiges Radio** (Diskette einlegen, Konfiguration wählen,
   Radio spielt, ohne Workbench) mit Vollbild-Oberfläche (640x256 mit 16 Farben, Länderkennzeichen, Pegel in Farbe)
@@ -85,10 +86,10 @@ und die WLAN-Funktionen bleiben erhalten.
 | Cursor hoch/runter, Mausrad, Scrollbalken | Liste durchblättern |
 | Lauter, Leiser, Klick in den Lautstärkebalken, `+` und `-` | Lautstärke |
 | Mute, Taste `M` | Ton aus/an |
-| Taste `U` | Standby-Uhr sofort anzeigen (Maus, Taste oder Mausrad holt das Radio zurück) |
+| Taste `U` | Standby-Uhr sofort anzeigen (Maus, Taste oder Mausrad holt das Radio zurück; nur Vollbild) |
 | Stereo / Mono | Umschalten auf Mono (Knopf zeigt die gewählte Betriebsart) |
-| Stern rechts in der Senderzeile, Taste `F` | Sender als Liebling markieren/entfernen (Pico speichert in `Radio.ini`) |
-| Knopf „Lieblinge“, Taste `L` | Liste auf Lieblinge beschränken / wieder alle Sender zeigen |
+| Stern rechts in der Senderzeile, Taste `F` | Sender als Liebling markieren/entfernen (Pico speichert in `Radio.ini`; nur Vollbild) |
+| Knopf „Lieblinge“, Taste `L` | Liste auf Lieblinge beschränken / wieder alle Sender zeigen (nur Vollbild) |
 | Knopf „Hell“/„Dunkel“, Taste `T` | Zwischen dunklem und hellem Thema wechseln (nur Vollbild-Oberfläche; die Standby-Uhr bleibt dunkel) |
 | Taste `R` | Senderliste neu aus `Radiosender.txt` laden |
 | Ende, `Q`, `Esc` | Radio ausschalten und beenden |
