@@ -25,6 +25,7 @@
 #include <math.h>
 #include <stdio.h>
 #include <stdlib.h>
+#include <time.h>
 
 #include "FreeRTOS.h"
 #include "task.h"
@@ -120,6 +121,56 @@ static char *trim(char *p) {
 }
 
 // reads the station file; returns the number of stations or -1 when it could not be read
+/* ------------------------------------------------------------------ settings (favourites, colour theme) */
+// /Radio.ini on the SD card:   theme=0|1   and one  fav=<station name>  line per favourite (matched by name,
+// so the list can be edited or re-ordered without losing the favourites)
+#define SETTINGS_FILE     CARD_MOUNTPOINT "/Radio.ini"
+static bool fav[MAX_STATIONS];
+static volatile int theme_light = 0;
+static char set_buf[2560];
+
+static void load_settings(void) {
+  FIL fil;
+  UINT br = 0;
+  memset(fav, 0, sizeof(fav));
+  sdc_lock();
+  FRESULT r = f_open(&fil, SETTINGS_FILE, FA_OPEN_EXISTING | FA_READ);
+  if(r == FR_OK) {
+    r = f_read(&fil, set_buf, sizeof(set_buf)-1, &br);
+    f_close(&fil);
+  }
+  sdc_unlock();
+  if(r != FR_OK) return;
+  set_buf[br] = 0;
+  char *p = set_buf;
+  while(*p) {
+    char *line = p;
+    char *nl = strchr(p, 10);
+    if(nl) { *nl = 0; p = nl + 1; } else p += strlen(p);
+    line = trim(line);
+    if(strncmp(line, "theme=", 6) == 0) theme_light = (line[6] == '1');
+    else if(strncmp(line, "fav=", 4) == 0) {
+      char *name = trim(line + 4);
+      for(int i = 0; i < n_stations; i++)
+        if(strcmp(stations[i].name, name) == 0) fav[i] = true;
+    }
+  }
+}
+
+static void save_settings(void) {
+  FIL fil;
+  UINT bw;
+  int len = snprintf(set_buf, sizeof(set_buf), "theme=%d\n", theme_light ? 1 : 0);
+  for(int i = 0; i < n_stations && len < (int)sizeof(set_buf) - 100; i++)
+    if(fav[i]) len += snprintf(set_buf + len, sizeof(set_buf) - len, "fav=%s\n", stations[i].name);
+  sdc_lock();
+  if(f_open(&fil, SETTINGS_FILE, FA_CREATE_ALWAYS | FA_WRITE) == FR_OK) {
+    f_write(&fil, set_buf, len, &bw);
+    f_close(&fil);
+  }
+  sdc_unlock();
+}
+
 static int load_station_file(void) {
   FIL fil;
   UINT br = 0;
@@ -159,6 +210,7 @@ static int load_station_file(void) {
   if(n == 0) return -1;
   memcpy(stations, list_tmp, sizeof(list_tmp[0]) * n);
   n_stations = n;
+  load_settings();
   debugf("radio: %d stations from sd card", n);
   return n;
 }
@@ -623,6 +675,56 @@ static bool send_wifi(int mode) {
   return send_line("W", buf, mode);
 }
 
+/* ------------------------------------------------------------------ clock for the Amiga program */
+// The SNTP client reports the UTC time about once an hour; in between the FreeRTOS tick counter
+// keeps it running. The local time is the [ntp] timezone of config.ini plus the EU summer time rule.
+static uint32_t clk_utc = 0, clk_tick = 0;
+static int clk_tz = 0;
+static volatile bool clk_valid = false;
+
+void radio_time_set(uint32_t utc, int tz_hours) {
+  clk_utc = utc;
+  clk_tz = tz_hours;
+  clk_tick = xTaskGetTickCount();
+  clk_valid = true;
+}
+
+// EU summer time: from the last Sunday in March 01:00 UTC to the last Sunday in October 01:00 UTC
+static bool eu_summer_time(const struct tm *t) {
+  int y = t->tm_year + 1900, m = t->tm_mon + 1;
+  if(m < 3 || m > 10) return false;
+  if(m > 3 && m < 10) return true;
+  if(m == 3) {
+    int last_sun = 31 - ((5 * y / 4 + 4) % 7);
+    return t->tm_mday > last_sun || (t->tm_mday == last_sun && t->tm_hour >= 1);
+  }
+  int last_sun = 31 - ((5 * y / 4 + 1) % 7);
+  return t->tm_mday < last_sun || (t->tm_mday == last_sun && t->tm_hour < 1);
+}
+
+// "HH:MM w DD.MM.YYYY" (w = weekday, 0 = Sunday); returns the minute number for change detection, -1 if no time yet
+static int clock_text(char *out, size_t size) {
+  if(!clk_valid) return -1;
+  uint32_t secs = (xTaskGetTickCount() - clk_tick) / configTICK_RATE_HZ;
+  time_t utc = (time_t)(clk_utc + secs);
+  struct tm t;
+  gmtime_r(&utc, &t);
+  time_t local = utc + 3600 * clk_tz + (eu_summer_time(&t) ? 3600 : 0);
+  gmtime_r(&local, &t);
+  snprintf(out, size, "%02d:%02d %d %02d.%02d.%04d", t.tm_hour, t.tm_min, t.tm_wday,
+           t.tm_mday, t.tm_mon + 1, t.tm_year + 1900);
+  return (int)(local / 60 % 100000);
+}
+
+// F<bits>: one character per station, 1 = favourite
+static void send_fav(void) {
+  char bits[MAX_STATIONS + 1];
+  int n = n_stations;
+  for(int i = 0; i < n; i++) bits[i] = fav[i] ? '1' : '0';
+  bits[n] = 0;
+  send_line("F", bits, 0);
+}
+
 // called from the AT command parser: the text after "atr"
 void radio_at_command(const char *c) {
   char buf[96];
@@ -645,6 +747,19 @@ void radio_at_command(const char *c) {
         snprintf(buf, sizeof(buf), "%d,%s", i, stations[i].name);
         send_line("S", buf, 0);
       }
+      send_fav();                         // favourites and colour theme belong to the list
+      snprintf(buf, sizeof(buf), "%d", theme_light ? 1 : 0);
+      send_line("H", buf, 0);
+      break;
+    case 'f': {                           // atrf<n>: toggle favourite n, answer with the new F line
+      int n = atoi(c + 1);
+      if(n >= 0 && n < NUM_STATIONS) { fav[n] = !fav[n]; save_settings(); send_fav(); at_wifi_puts("OK\r\n"); }
+      else at_wifi_puts("ERROR\r\n");
+      break; }
+    case 'h':                             // atrh0 / atrh1: dark / light colour theme (remembered)
+      theme_light = (c[1] == '1');
+      save_settings();
+      at_wifi_puts("OK\r\n");
       break;
     case '?':                             // atr?: current state
       send_station(0);
@@ -670,6 +785,7 @@ static int level_db(int peak) {
 // sends unsolicited messages (station, title, levels, errors) while the Amiga program is subscribed
 static void radio_ctl_task(__attribute__((unused)) void *parms) {
   uint32_t sent_station = 0, sent_title = 0, sent_err = 0;
+  int sent_clock = -1;
   bool was_sub = false, wifi_pending = false;
   TickType_t next = xTaskGetTickCount();
   TickType_t last_m = next;
@@ -680,6 +796,7 @@ static void radio_ctl_task(__attribute__((unused)) void *parms) {
       was_sub = true;
       sent_station = sent_title = 0;
       sent_err = err_ver;
+      sent_clock = -1;
       wifi_pending = true;
       at_wifi_puts_wait("\r\n", 100);   // finish any half line left from earlier
     }
@@ -696,6 +813,11 @@ static void radio_ctl_task(__attribute__((unused)) void *parms) {
     if(sent_err != err_ver) {
       uint32_t v = err_ver;
       if(send_line("E", err_msg, 1)) sent_err = v;
+    }
+    {                                      // clock: once when subscribing, then at every full minute
+      char cb[32];
+      int minute = clock_text(cb, sizeof(cb));
+      if(minute >= 0 && minute != sent_clock && send_line("C", cb, 1)) sent_clock = minute;
     }
     int l = level_db(peak_l), r = level_db(peak_r);
     peak_l = peak_r = 0;

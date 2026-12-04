@@ -37,7 +37,7 @@ Statusport TCP 7777 auf der Pico-IP (eine Zeile pro Sekunde: Zustand, Ringpuffer
 Pegelmeldungen, Titel). `tools/pico-dev/statuslog.py <Sekunden> <Datei>` schreibt sie mit.
 
 ## Stand 17.11.2026 (abgenommen)
-- Firmware `pico/fpga_companion_PICO2_radio_v3.uf2`, Core `fpga/NanoMig_PicoRadio_v0.18.fs`, Diskette `ADF/Amiga WebRadio.adf`
+- Firmware `pico/fpga_companion_PICO2_radio_v5.uf2`, Core `fpga/NanoMig_PicoRadio_v0.18.fs`, Diskette `ADF/Amiga WebRadio.adf`
   (ueber `drive1=` in `Workbench_3.1_Magic.amiga.ini`; `amiga.ini` startet diese Konfiguration, hotkey F1).
 - Senderliste: `Radiosender.txt` im SD-Hauptverzeichnis (`AT - Name | http://adresse`, 53 Sender, je Land alphabetisch),
   Master-Kopie `pico/Radiosender.txt`. Neu einlesen mit Taste R im Programm.
@@ -56,3 +56,24 @@ Pegelmeldungen, Titel). `tools/pico-dev/statuslog.py <Sekunden> <Datei>` schreib
 - Layout in logischen 320x256-Koordinaten, waagrechter Faktor `hs` (1 oder 2), Texte in echter Zeichenbreite.
 - `serial.device` ist bei Kickstart 3.1 nicht im ROM und muss auf der Boot-Diskette unter `Devs/` liegen (nicht weitergeben).
 - Titeltexte: typografische UTF-8-Zeichen (Gedankenstrich, Apostroph, Anfuehrungszeichen, Auslassung) werden durch ASCII ersetzt.
+
+## Stand 04.12.2026: Uhr und Standby
+- Firmware `pico/fpga_companion_PICO2_radio_v5.uf2`: Der SNTP-Client des Companions ruft in `sntp_set_system_time()` (mcu_hw.c)
+  `radio_time_set(utc, timezone)` auf. radio.c haelt die UTC-Zeit mit dem FreeRTOS-Tick weiter und rechnet Ortszeit =
+  UTC + `[NTP] TIMEZONE` aus config.ini + EU-Sommerzeit (letzter Sonntag im Maerz bis Oktober, 01:00 UTC).
+- Neue Meldung an den Amiga: `C<HH:MM> <Wochentag 0=So> <TT.MM.JJJJ>`, z. B. `C21:05 5 04.12.2026`. Sie kommt beim Abonnieren
+  (ATRA1) und danach bei jedem Minutenwechsel. Ohne Zeit (noch kein NTP) kommt nichts.
+- Amiga-Programm: Uhr in der Kopfleiste (Workbench: im Fenstertitel). Nach `STANDBY_SECS` (120, mit `vc -DSTANDBY_SECS=0` aus)
+  Sekunden ohne Bedienung oeffnet es ein zweites randloses Fenster ueber dem Radio (Datum, Sender, Titel, leerer Mauszeiger).
+  Maus, Taste oder Mausrad schliessen es, dann wird das Radio neu gezeichnet. Taste U startet den Standby sofort.
+  Mit aelterer Firmware (keine Meldung C) bleibt der Standby aus.
+
+## Stand 04.12.2026: Lieblinge und Thema
+- Firmware `pico/fpga_companion_PICO2_radio_v5.uf2` (enthaelt die Uhr aus v4). Neue Befehle: `ATRF<n>` Liebling umschalten,
+  `ATRH<0|1>` Thema (0 dunkel, 1 hell). Neue Meldungen: `F<bits>` (eine Stelle 0/1 je Sender, in Listenreihenfolge) und `H<0|1>`;
+  beide kommen beim Abonnieren (ATRA1) und nach jeder Aenderung.
+- Speicherort: `/Radio.ini` im SD-Hauptverzeichnis (`theme=0|1`, je Liebling eine Zeile `fav=<Sendername>`). Der Pico legt sie beim ersten Aendern an,
+  liest sie beim Start und schreibt unter `sdc_lock`. Lieblinge haengen am Sendernamen, bleiben also nach Umsortieren von `Radiosender.txt` erhalten.
+- Der Kern-FIFO zum Amiga fasst nur 15 Byte; lange Meldungen gehen deshalb in Stuecken.
+- Amiga-Programm: Stern rechts in der Senderzeile (Klick oder Taste F), Knopf „Lieblinge“ / Taste L filtert die Liste (Ansicht `viewN/viewAt/viewPos`),
+  Knopf „Hell“/„Dunkel“ / Taste T wechselt die Palette (`modernPal` / `modernPalLight`). Mit aelterer Firmware sind die Knoepfe wirkungslos.

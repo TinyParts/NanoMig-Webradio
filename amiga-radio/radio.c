@@ -15,7 +15,15 @@
  *
  * Bedienung: Maus (Sender anklicken, Knoepfe, Scrollbalken, Mausrad) oder Tasten
  *   Cursor hoch/runter = Auswahl, Return = abspielen, + / - = Lautstaerke, M = Mute,
- *   R = Liste neu laden, Q oder Esc = Ende
+ *   R = Liste neu laden, U = Standby-Uhr, F = Lieblings-Stern an/aus, L = nur Lieblinge zeigen,
+ *   T = helles/dunkles Thema, Q oder Esc = Ende
+ *
+ * Uhr: Der Pico meldet jede Minute die Ortszeit (C21:05 5 04.12.2026). Sie steht in der Kopfleiste. Ohne Bedienung
+ *   zeigt ein zweites Vollbildfenster nach STANDBY_SECS Sekunden eine grosse Uhr mit Datum, Sender und Titel;
+ *   Maus, Taste oder Mausrad holen das Radio zurueck. Mit aelterer Pico-Firmware (ohne Uhr) bleibt alles wie vorher.
+ *
+ * Lieblinge und Thema: Der Pico speichert beides in /Radio.ini auf der SD-Karte (Befehle ATRF<n> und ATRH<0|1>,
+ *   Meldungen F<bits> und H<0|1>). Mit aelterer Pico-Firmware bleiben die Knoepfe ohne Wirkung.
  *
  * Bauen mit VBCC (m68k-amigaos): siehe build.bat
  */
@@ -121,6 +129,28 @@ static BOOL muted = FALSE;
 static BOOL mono = FALSE;
 static int  dragOffset = 0;
 static UBYTE lastWheel = 0;
+
+/* Uhr (Meldung C vom Pico) und Standby */
+#ifndef STANDBY_SECS
+#define STANDBY_SECS 120                /* Sekunden ohne Bedienung bis zur Standby-Uhr, 0 = aus (vc -DSTANDBY_SECS=0) */
+#endif
+static BOOL clkValid = FALSE;
+static int  clkH = 0, clkM = 0, clkW = 0, clkD = 1, clkMo = 1, clkY = 2026;
+static struct Window *sbWin = NULL;     /* Standby-Fenster ueber dem Radio */
+static UWORD *nullPtr = NULL;           /* leerer Mauszeiger (Chip-RAM) */
+static int  idleTicks = 0, sbGrace = 0;
+static int  lastMX = -1, lastMY = -1;
+static char winTitle[40] = "Internetradio";
+static void sbDraw(int full);
+static void sbInfo(void);
+static void openStandby(void);
+static void closeStandby(void);
+static BOOL fav[MAX_STATIONS];          /* Lieblinge (der Pico merkt sie sich in Radio.ini auf der SD-Karte) */
+static int  favCount = 0;
+static BOOL favOnly = FALSE;            /* Liste zeigt nur Lieblinge */
+static BOOL lightTheme = FALSE;         /* helles Thema (nur Vollbild-Oberflaeche) */
+static void applyTheme(void);
+static void recountFav(void);
 
 /* Farben (Pens) aus der Workbench-Palette, damit es in jedem Farbschema lesbar ist */
 static int P_TEXT = 1, P_BACK = 0, P_FILL = 3, P_FTEXT = 0;
@@ -408,9 +438,28 @@ static void c_drawMetersStatic(void)
 
 static void drawList(void);
 
+static int viewN(void) { return favOnly ? favCount : nStations; }
+
+static int viewAt(int pos)                      /* Nummer des Senders an Listenplatz pos */
+{
+    int i, k = 0;
+    if (!favOnly) return pos;
+    for (i = 0; i < nStations; i++) if (fav[i]) { if (k == pos) return i; k++; }
+    return -1;
+}
+
+static int viewPos(int idx)                     /* Listenplatz eines Senders, -1 = nicht in der Liste */
+{
+    int i, k = 0;
+    if (!favOnly) return idx;
+    if (idx < 0 || idx >= nStations || !fav[idx]) return -1;
+    for (i = 0; i < idx; i++) if (fav[i]) k++;
+    return k;
+}
+
 static int maxTop(void)
 {
-    int m = nStations - VISIBLE_ROWS;
+    int m = viewN() - VISIBLE_ROWS;
     return m > 0 ? m : 0;
 }
 
@@ -644,8 +693,11 @@ static void handleLine(char *l)
         char *c = strchr(l, ',');
         current = n;
         if (c) { fromUtf8(curName, c + 1, NAME_LEN); }
-        if (n >= 0) { selected = n; if (selected < topRow) topRow = selected;
-                      if (selected >= topRow + VISIBLE_ROWS) topRow = selected - VISIBLE_ROWS + 1; }
+        if (n >= 0 && viewPos(n) >= 0) {
+            int vp = viewPos(n);
+            selected = n; if (vp < topRow) topRow = vp;
+            if (vp >= topRow + VISIBLE_ROWS) topRow = vp - VISIBLE_ROWS + 1;
+        }
         title[0] = 0;
         titleOff = 0; titleWait = 20;
         drawHeader(); drawList();
@@ -664,6 +716,29 @@ static void handleLine(char *l)
         if (b < levelR - 6) b = levelR - 6;
         if (a != levelL || b != levelR) { levelL = a; levelR = b; drawMeters(); }
         break; }
+    case 'F': {                                              /* Lieblinge: F0100100... (eine Stelle je Sender) */
+        int i, n = strlen(l) - 1;
+        for (i = 0; i < MAX_STATIONS; i++) fav[i] = (i < n && l[1 + i] == '1');
+        recountFav();
+        if (topRow > maxTop()) topRow = maxTop();
+        listDirty = 3;
+        break; }
+    case 'H':                                                /* Thema: H0 dunkel, H1 hell */
+        if ((l[1] == '1') != lightTheme) { lightTheme = (l[1] == '1'); applyTheme(); }
+        break;
+    case 'C':                                                /* Uhr: C21:05 5 04.12.2026 */
+        if (strlen(l) >= 19) {
+            clkH = atoi(l + 1); clkM = atoi(l + 4); clkW = atoi(l + 7) % 7;
+            clkD = atoi(l + 9); clkMo = atoi(l + 12); clkY = atoi(l + 15);
+            clkValid = TRUE;
+            if (sbWin) sbDraw(0);
+            else if (modern) m_drawTop();
+            else {
+                sprintf(winTitle, "Internetradio   %02d:%02d", clkH, clkM);
+                SetWindowTitles(win, (UBYTE *)winTitle, (UBYTE *)-1);
+            }
+        }
+        break;
     case 'W':
         sprintf(status, "WLAN %s", l + 1);
         drawStatus();
@@ -676,6 +751,7 @@ static void handleLine(char *l)
     default:
         break;
     }
+    if (sbWin && (l[0] == 'P' || l[0] == 'T')) sbInfo();
 }
 
 static void feedByte(UBYTE c)
@@ -725,14 +801,57 @@ static void setVolume(int v)
 
 static void moveSelection(int d)
 {
-    int n = selected + d;
+    int p = viewPos(selected), n, cnt = viewN();
+    if (cnt <= 0) return;
+    if (p < 0) p = 0;
+    n = p + d;
     if (n < 0) n = 0;
-    if (n >= nStations) n = nStations - 1;
-    if (n < 0) return;
-    selected = n;
-    if (selected < topRow) topRow = selected;
-    if (selected >= topRow + VISIBLE_ROWS) topRow = selected - VISIBLE_ROWS + 1;
+    if (n >= cnt) n = cnt - 1;
+    selected = viewAt(n);
+    if (n < topRow) topRow = n;
+    if (n >= topRow + VISIBLE_ROWS) topRow = n - VISIBLE_ROWS + 1;
     drawList();
+}
+
+static void recountFav(void)
+{
+    int i;
+    favCount = 0;
+    for (i = 0; i < nStations; i++) if (fav[i]) favCount++;
+    if (favOnly && favCount == 0) favOnly = FALSE;
+}
+
+static void toggleFav(int i)
+{
+    if (i < 0 || i >= nStations) return;
+    fav[i] = !fav[i];
+    sendCmd("F", i);                              /* der Pico speichert und meldet die Lieblinge zurueck */
+    recountFav();
+    if (favOnly && !fav[selected]) selected = viewAt(0);
+    if (topRow > maxTop()) topRow = maxTop();
+    drawList();
+    drawButton(4, 0);
+}
+
+static void toggleFavOnly(void)
+{
+    if (!favOnly && favCount == 0) {
+        strcpy(status, "Noch keine Lieblinge: Stern anklicken oder Taste F");
+        drawStatus();
+        return;
+    }
+    favOnly = !favOnly;
+    topRow = 0;
+    if (favOnly && !fav[selected]) selected = viewAt(0);
+    drawList();
+    drawButton(4, 0);
+}
+
+static void toggleTheme(void)
+{
+    lightTheme = !lightTheme;
+    sendCmd("H", lightTheme ? 1 : 0);              /* der Pico merkt sich das Thema */
+    applyTheme();
 }
 
 static void reload(void)
@@ -784,6 +903,21 @@ static const UWORD modernPal[32] = {
     0x057A, 0x0468, 0x0357, 0x0246,      /* 20-23 Knopf normal */
     0x07DF, 0x05CF, 0x04BE, 0x039D,      /* 24-27 Knopf aktiv */
     0x07DF, 0x039D, 0x0357, 0x0134 };    /* 28-29 Schieber gefuellt, 30-31 Schieber leer */
+
+static const UWORD modernPalLight[32] = {
+    0x0CDE, 0x0EEF, 0x09AC, 0x0048, 0x0112, 0x0446, 0x0558, 0x00A4,
+    0x0DA0, 0x0D22, 0x08BE, 0x09BD, 0x0D21, 0x0FFF, 0x0FC0, 0x006A,
+    0x0ABE, 0x09AD, 0x08AC, 0x079B,      /* 16-19 Kopfleiste (hell -> dunkel) */
+    0x0CDE, 0x0BCD, 0x0ABC, 0x09AB,      /* 20-23 Knopf normal */
+    0x0ACF, 0x08BE, 0x07AD, 0x069C,      /* 24-27 Knopf aktiv */
+    0x0048, 0x006A, 0x09AC, 0x08BD };    /* 28-29 Schieber gefuellt, 30-31 Schieber leer */
+
+static void applyTheme(void)
+{
+    if (!ownScreen || !modern || sbWin) return;          /* Standby bleibt dunkel */
+    LoadRGB4(&ownScreen->ViewPort, (UWORD *)(lightTheme ? modernPalLight : modernPal), hs == 2 ? 16 : 32);
+    drawAll();
+}
 
 /* senkrechter Farbverlauf aus n Streifen (Pens p0..p0+n-1) */
 static void bands(int x, int y, int w, int h, int p0, int n)
@@ -860,8 +994,8 @@ static void m_chip(int x, int y, const char *code, int surround)
     int bg, fg;
     if (!code[0]) { fillRect(x, y, chipW, 10, surround); return; }
     if (strcmp(code, "AT") == 0) { bg = MC_AT; fg = MC_CH; }
-    else if (strcmp(code, "DE") == 0) { bg = MC_DE; fg = MC_BG; }
-    else if (strcmp(code, "CH") == 0) { bg = MC_CH; fg = MC_WHITE; }
+    else if (strcmp(code, "DE") == 0) { bg = MC_DE; fg = lightTheme ? MC_WHITE : MC_BG; }
+    else if (strcmp(code, "CH") == 0) { bg = MC_CH; fg = lightTheme ? MC_AT : MC_WHITE; }
     else { bg = MC_DIM; fg = MC_BG; }
     fillRect(x, y, chipW, 1, bg);
     fillRect(x, y + 1, chipPad, 8, bg);
@@ -913,19 +1047,29 @@ static void m_drawTitleLine(void)
 }
 
 static char m_cntShown[24] = "";
+static char m_clkShown[8] = "";
 static char m_stShown[64] = "";
 
 /* Kopfleiste rechts: Anzahl der Sender; unten links: Status */
 static void m_drawTop(void)
 {
-    char b[24];
+    char b[24], ck[8];
     int n;
-    sprintf(b, "%d Sender", nStations);
+    if (favOnly) sprintf(b, "%d Lieblinge", viewN());
+    else sprintf(b, "%d Sender", nStations);
     if (strcmp(b, m_cntShown) != 0) {
         bands(200, 0, 120, 15, 16, 4);
         fillRect(200, 15, 120, 1, MC_ACC);
         drawTextT(312 - cw(TextLength(rp, (STRPTR)b, strlen(b))), 4, b, strlen(b), MC_WHITE);
         strcpy(m_cntShown, b);
+    }
+    if (clkValid) {
+        sprintf(ck, "%02d:%02d", clkH, clkM);
+        if (strcmp(ck, m_clkShown) != 0) {
+            bands(116, 0, 88, 15, 16, 4);
+            drawTextT(160 - cw(5 * FW) / 2, 4, ck, 5, MC_WHITE);
+            strcpy(m_clkShown, ck);
+        }
     }
     if (strcmp(status, m_stShown) != 0) {
         n = strlen(status);
@@ -995,45 +1139,49 @@ static void m_drawVolume(void)
     }
 }
 
-static const int m_bx[5] = { 4, 82, 160, 238, 252 };
-static const int m_bw[5] = { 76, 76, 76, 76, 64 };
-static const int m_by[5] = { 126, 126, 126, 126, 238 };
-static const int m_bh[5] = { 18, 18, 18, 18, 16 };
+static const int m_bx[7] = { 4, 56, 108, 160, 212, 264, 252 };
+static const int m_bw[7] = { 50, 50, 50, 50, 50, 52, 64 };
+static const int m_by[7] = { 126, 126, 126, 126, 126, 126, 238 };
+static const int m_bh[7] = { 18, 18, 18, 18, 18, 18, 16 };
 
 static void m_drawButton(int idx, int pressed)
 {
-    const char *label;
-    int len, tw, th, active = 0;
+    const char *label, *alt = NULL;
+    int len, tw, th, active = 0, hl;
     switch (idx) {
     case 0: label = "Leiser"; break;
     case 1: label = "Lauter"; break;
-    case 2: label = muted ? "Mute AN" : "Mute"; break;
-    case 3: label = mono ? "Mono AN" : "Stereo"; break;
+    case 2: label = muted ? "Mute AN" : "Mute"; alt = "Mute"; break;
+    case 3: label = mono ? "Mono AN" : "Stereo"; if (mono) alt = "Mono"; break;
+    case 4: label = "Lieblinge"; alt = "Fav"; break;
+    case 5: label = lightTheme ? "Dunkel" : "Hell"; break;
     default: label = "Ende"; break;
     }
     if ((idx == 2 && muted) || (idx == 3 && mono)) active = 1;
+    hl = pressed || (idx == 4 && favOnly);
     len = strlen(label);
     tw = TextLength(rp, (STRPTR)label, len);
+    if (alt && tw > m_bw[idx] * hs - 4) { label = alt; len = strlen(label); tw = TextLength(rp, (STRPTR)label, len); }
     th = m_bh[idx];
 #if BTN3D
     if (!pressed && active) fillRect(m_bx[idx], m_by[idx], m_bw[idx], th, MC_RED);
     else bands(m_bx[idx], m_by[idx], m_bw[idx], th, pressed ? 24 : 20, 4);      /* Verlauf */
     notch(m_bx[idx], m_by[idx], m_bw[idx], th, MC_BG);                            /* runde Ecken */
 #else
-    fillRect(m_bx[idx], m_by[idx], m_bw[idx], th, pressed ? MC_ACC : (active ? MC_RED : MC_TRACK));     /* flach, eckig */
+    fillRect(m_bx[idx], m_by[idx], m_bw[idx], th, hl ? MC_ACC : (active ? MC_RED : MC_TRACK));     /* flach, eckig */
 #endif
-    drawTextT(m_bx[idx] + (m_bw[idx] - cw(tw)) / 2, m_by[idx] + (th - 8) / 2, label, len, pressed ? MC_BG : MC_WHITE);   /* aktiv = rot */
+    drawTextT(m_bx[idx] + (m_bw[idx] - cw(tw)) / 2, m_by[idx] + (th - 8) / 2, label, len, hl ? MC_BG : MC_WHITE);   /* aktiv = rot */
 }
 
 static void m_drawButtons(void)
 {
     int i;
-    for (i = 0; i < 5; i++) m_drawButton(i, i == pressedBtn);
+    for (i = 0; i < 7; i++) m_drawButton(i, i == pressedBtn);
 }
 
 static void m_thumb(int *ty, int *th)
 {
-    int n = nStations, mt = maxTop(), h;
+    int n = viewN(), mt = maxTop(), h;
     h = n > VISIBLE_ROWS ? M_LIST_H * VISIBLE_ROWS / n : M_LIST_H;
     if (h < 12) h = 12;
     if (h > M_LIST_H) h = M_LIST_H;
@@ -1050,18 +1198,29 @@ static void m_drawScrollbar(void)
     fillRect(M_SBX, ty + th, M_SBW, M_ROWS_Y + M_LIST_H - ty - th, MC_TRACK);
 }
 
+/* Stern (7 x 7): gelb = Liebling, blass = noch nicht */
+static void m_star(int x, int y, int on)
+{
+    static const char *rows[7] = { "...#...", "...#...", "#######", ".#####.", "..###..", ".##.##.", ".#...#." };
+    int r, c;
+    for (r = 0; r < 7; r++)
+        for (c = 0; c < 7; c++)
+            if (rows[r][c] == '#') fillRect(x + c, y + r, 1, 1, on ? MC_YELLOW : MC_TRACK);
+}
+
 static void m_drawList(void)
 {
     int row;
-    int nmc = (304 - LTX) * hs / FW;                       /* Zeichen je Name */
+    int nmc = (292 - LTX) * hs / FW;                       /* Zeichen je Name (rechts der Stern) */
     int used = cw(nmc * FW);                               /* davon belegte logische Breite */
     if (nmc > 79) nmc = 79;
     for (row = 0; row < VISIBLE_ROWS; row++) {
         char code[4], b[84];
         const char *nm;
         int y = M_ROWS_Y + row * M_ROW_H;
-        int i = topRow + row, sel = 0, cur = 0, bg, len;
-        if (i < nStations) {
+        int pos = topRow + row, i = -1, sel = 0, cur = 0, bg, len;
+        if (pos < viewN()) {
+            i = viewAt(pos);
             sel = (i == selected);
             cur = (i == current);
             nm = m_split(stations[i], code);
@@ -1085,6 +1244,7 @@ static void m_drawList(void)
         drawText(LTX, y + 2, b, nmc, cur ? MC_ACC : (sel ? MC_WHITE : MC_GRAY), bg);
         fillRect(LTX + used, y + 2, 304 - LTX - used, 8, bg);
         fillRect(LTX, y + 10, 304 - LTX, 2, bg);
+        if (i >= 0) m_star(294, y + 2, fav[i]);
     }
     m_drawScrollbar();
     m_drawTop();
@@ -1107,6 +1267,7 @@ static void m_drawAll(void)
     drawText(LTX, 25, "L\xe4uft gerade", 12, MC_DIM, MC_PANEL);
     drawText(10, 108, "Vol", 3, MC_DIM, MC_PANEL);
     m_cntShown[0] = 0;
+    m_clkShown[0] = 0;
     m_stShown[0] = 0;
     m_shownVol = -1;
     m_shownVT[0] = 0;
@@ -1122,7 +1283,7 @@ static void m_drawAll(void)
 static BOOL m_handleClick(int x, int y)
 {
     int b;
-    for (b = 0; b < 5; b++) {
+    for (b = 0; b < 7; b++) {
         if (x >= m_bx[b] && x < m_bx[b] + m_bw[b] && y >= m_by[b] && y < m_by[b] + m_bh[b]) {
             pressedBtn = b;
             m_drawButton(b, 1);
@@ -1131,6 +1292,8 @@ static BOOL m_handleClick(int x, int y)
             case 1: setVolume(volume + 5); break;
             case 2: toggleMute(); break;
             case 3: toggleMono(); break;
+            case 4: toggleFavOnly(); break;
+            case 5: toggleTheme(); break;
             default: return FALSE;
             }
             return TRUE;
@@ -1149,8 +1312,12 @@ static BOOL m_handleClick(int x, int y)
             else if (y < ty) setTop(topRow - VISIBLE_ROWS);
             else setTop(topRow + VISIBLE_ROWS);
         } else if (x >= M_LIST_X && x < M_SBX - 2) {
-            int i = topRow + (y - M_ROWS_Y) / M_ROW_H;
-            if (i < nStations) { selected = i; drawList(); playSelected(); }
+            int pos = topRow + (y - M_ROWS_Y) / M_ROW_H;
+            if (pos < viewN()) {
+                int i = viewAt(pos);
+                if (x >= 292) toggleFav(i);
+                else { selected = i; drawList(); playSelected(); }
+            }
         }
     }
     return TRUE;
@@ -1245,7 +1412,9 @@ static void pollWheel(void)
     v = (UBYTE)(*(volatile UWORD *)SCRDAT_ADDR & 0xFF);
     d = (BYTE)(v - lastWheel);
     lastWheel = v;
-    if (d) setTop(topRow - d * 2);       /* Rad nach oben (positiv) = Liste nach oben */
+    if (d) { setTop(topRow - d * 2); idleTicks = 0; }   /* Rad nach oben (positiv) = Liste nach oben */
+    if (win->MouseX != lastMX || win->MouseY != lastMY) { lastMX = win->MouseX; lastMY = win->MouseY; idleTicks = 0; }
+    else if (STANDBY_SECS > 0 && clkValid && modern && !sbWin && ++idleTicks >= STANDBY_SECS * 10) openStandby();
 }
 
 static BOOL handleKey(UWORD code, UWORD qual, ULONG cls)
@@ -1259,12 +1428,174 @@ static BOOL handleKey(UWORD code, UWORD qual, ULONG cls)
         case '-': setVolume(volume - 5); break;
         case 'm': case 'M': case 's': case 'S': toggleMute(); break;
         case 'r': case 'R': reload(); break;
+        case 'u': case 'U': if (clkValid && modern) openStandby(); break;
+        case 'f': case 'F': if (modern) toggleFav(selected); break;
+        case 'l': case 'L': if (modern) toggleFavOnly(); break;
+        case 't': case 'T': if (modern) toggleTheme(); break;
         }
     } else if (cls == IDCMP_RAWKEY) {
         if (code == 0x4C) moveSelection(-1);        /* Cursor hoch */
         else if (code == 0x4D) moveSelection(1);    /* Cursor runter */
     }
     return TRUE;
+}
+
+/* ---------------- Standby-Uhr ---------------- */
+static const char *wdNames[7] = { "Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag" };
+static const char *moNames[12] = { "Januar", "Februar", "M\xe4rz", "April", "Mai", "Juni", "Juli",
+                                   "August", "September", "Oktober", "November", "Dezember" };
+static char sbTShown[8] = "";
+static char sbDShown[48] = "";
+
+/* Text in k-facher Groesse (Bildpunkt k x k im Bild quadratisch), px = Anfang in Bildpunkten */
+static void hugeText(int px, int y, const char *s, int len, int pen, int k)
+{
+    struct TextFont *tf = rp->Font;
+    UBYTE *data = (UBYTE *)tf->tf_CharData;
+    ULONG *loc = (ULONG *)tf->tf_CharLoc;
+    int mod = tf->tf_Modulo, ys = tf->tf_YSize;
+    int hk = k * hs, i, r, kk;
+    SetAPen(rp, mapPen(pen));
+    for (i = 0; i < len; i++) {
+        int c = (UBYTE)s[i], idx, off, w, cx = px + i * FW * hk;
+        if (c < tf->tf_LoChar || c > tf->tf_HiChar) idx = tf->tf_HiChar - tf->tf_LoChar + 1;
+        else idx = c - tf->tf_LoChar;
+        off = (int)(loc[idx] >> 16);
+        w = (int)(loc[idx] & 0xFFFF);
+        for (r = 0; r < ys; r++) {
+            const UBYTE *row = data + r * mod;
+            kk = 0;
+            while (kk < w) {
+                int bit = off + kk;
+                if (row[bit >> 3] & (0x80 >> (bit & 7))) {
+                    int st = kk;
+                    while (kk < w && (row[(off + kk) >> 3] & (0x80 >> ((off + kk) & 7)))) kk++;
+                    RectFill(rp, ox + cx + st * hk, oy + (y + r * k) * vs,
+                             ox + cx + kk * hk - 1, oy + (y + (r + 1) * k) * vs - 1);
+                } else kk++;
+            }
+        }
+    }
+}
+
+/* Sender und Titel unter dem Datum */
+static void sbInfo(void)
+{
+    struct RastPort *srp = rp;
+    int sox = ox, soy = oy, n, maxc = 300 * hs / FW;
+    if (!sbWin) return;
+    rp = sbWin->RPort; ox = 0; oy = 0;
+    fillRect(0, 170, 320, 34, MC_BG);
+    if (current >= 0 && curName[0]) {
+        n = strlen(curName); if (n > maxc) n = maxc;
+        drawText((320 - cw(n * FW)) / 2, 172, curName, n, MC_DIM, MC_BG);
+    }
+    if (title[0]) {
+        n = strlen(title); if (n > maxc) n = maxc;
+        drawText((320 - cw(n * FW)) / 2, 188, title, n, MC_GRAY, MC_BG);
+    }
+    rp = srp; ox = sox; oy = soy;
+}
+
+/* full = 1: alles neu, sonst nur Zeit und Datum, wenn sie sich geaendert haben */
+static void sbDraw(int full)
+{
+    struct RastPort *srp = rp;
+    int sox = ox, soy = oy, len, k = 7, wpx;
+    char t[8], d[48];
+    const char *hint = "Taste oder Maus: zur" "\xfc" "ck";
+    if (!sbWin) return;
+    rp = sbWin->RPort; ox = 0; oy = 0;
+    if (full) {
+        fillRect(0, 0, 320, 256, MC_BG);
+        sbTShown[0] = 0; sbDShown[0] = 0;
+        drawText((320 - cw((int)strlen(hint) * FW)) / 2, 238, hint, (int)strlen(hint), MC_TRACK, MC_BG);
+    }
+    if (clkValid) sprintf(t, "%02d:%02d", clkH, clkM); else strcpy(t, "--:--");
+    if (strcmp(t, sbTShown) != 0) {
+        wpx = 5 * FW * k * hs;
+        fillRect(0, 56, 320, 64, MC_BG);
+        hugeText((320 * hs - wpx) / 2, 60, t, 5, MC_ACC, k);
+        strcpy(sbTShown, t);
+    }
+    if (clkValid) sprintf(d, "%s, %d. %s %d", wdNames[clkW], clkD, moNames[(clkMo + 11) % 12], clkY);
+    else d[0] = 0;
+    if (strcmp(d, sbDShown) != 0) {
+        len = strlen(d);
+        fillRect(0, 128, 320, 20, MC_BG);
+        if (len > 0) {
+            if (len * 2 * FW <= 300 * hs) bigText((320 - cw(len * 2 * FW)) / 2, 130, d, len, MC_GRAY, MC_BG);
+            else drawText((320 - cw(len * FW)) / 2, 134, d, len, MC_GRAY, MC_BG);
+        }
+        strcpy(sbDShown, d);
+    }
+    rp = srp; ox = sox; oy = soy;
+    if (full) sbInfo();
+}
+
+static void openStandby(void)
+{
+    if (sbWin || !modern || !ownScreen) return;
+    sbWin = OpenWindowTags(NULL,
+        WA_Left, 0, WA_Top, 0, WA_Width, 320 * hs, WA_Height, 256,
+        WA_CustomScreen, (ULONG)ownScreen,
+        WA_Borderless, TRUE,
+        WA_IDCMP, IDCMP_MOUSEBUTTONS | IDCMP_VANILLAKEY | IDCMP_RAWKEY | IDCMP_MOUSEMOVE | IDCMP_INTUITICKS,
+        WA_Activate, TRUE, WA_RMBTrap, TRUE,
+        WA_SimpleRefresh, TRUE, WA_NoCareRefresh, TRUE,
+        TAG_DONE);
+    if (!sbWin) return;
+    if (lightTheme) LoadRGB4(&ownScreen->ViewPort, (UWORD *)modernPal, hs == 2 ? 16 : 32);
+    if (topazFont) SetFont(sbWin->RPort, topazFont);
+    SetDrMd(sbWin->RPort, JAM2);
+    if (!nullPtr) nullPtr = (UWORD *)AllocMem(12, MEMF_CHIP | MEMF_CLEAR);
+    if (nullPtr) SetPointer(sbWin, nullPtr, 1, 16, 0, 0);
+    ReportMouse(TRUE, sbWin);
+    sbGrace = 5;                          /* Mausbewegungen in der ersten halben Sekunde ignorieren */
+    lastWheel = (UBYTE)(*(volatile UWORD *)SCRDAT_ADDR & 0xFF);
+    sbDraw(1);
+}
+
+static void killStandby(void)
+{
+    if (sbWin) { ClearPointer(sbWin); CloseWindow(sbWin); sbWin = NULL; }
+    if (nullPtr) { FreeMem(nullPtr, 12); nullPtr = NULL; }
+    if (lightTheme && ownScreen && modern)
+        LoadRGB4(&ownScreen->ViewPort, (UWORD *)modernPalLight, hs == 2 ? 16 : 32);
+}
+
+static void closeStandby(void)
+{
+    if (!sbWin) return;
+    killStandby();
+    idleTicks = 0;
+    lastMX = -1;
+    lastWheel = (UBYTE)(*(volatile UWORD *)SCRDAT_ADDR & 0xFF);
+    ActivateWindow(win);
+    drawAll();
+}
+
+/* Meldungen des Standby-Fensters: jede Bedienung weckt das Radio wieder auf */
+static void sbEvents(void)
+{
+    struct IntuiMessage *im;
+    while (sbWin && (im = (struct IntuiMessage *)GetMsg(sbWin->UserPort)) != NULL) {
+        ULONG cls = im->Class;
+        UWORD code = im->Code;
+        BOOL wake = FALSE;
+        ReplyMsg((struct Message *)im);
+        switch (cls) {
+        case IDCMP_MOUSEBUTTONS: if (!(code & 0x80)) wake = TRUE; break;
+        case IDCMP_VANILLAKEY: wake = TRUE; break;
+        case IDCMP_RAWKEY: if (!(code & 0x80)) wake = TRUE; break;
+        case IDCMP_MOUSEMOVE: if (sbGrace == 0) wake = TRUE; break;
+        case IDCMP_INTUITICKS:
+            if (sbGrace > 0) sbGrace--;
+            if ((UBYTE)(*(volatile UWORD *)SCRDAT_ADDR & 0xFF) != lastWheel) wake = TRUE;   /* Mausrad */
+            break;
+        }
+        if (wake) closeStandby();
+    }
 }
 
 /* ---------------- Hauptprogramm ---------------- */
@@ -1388,7 +1719,8 @@ int main(void)
     serSig = serOpen ? (1UL << rdPort->mp_SigBit) : 0;
 
     while (running) {
-        ULONG got = Wait(winSig | serSig);
+        ULONG sbSig = sbWin ? (1UL << sbWin->UserPort->mp_SigBit) : 0;
+        ULONG got = Wait(winSig | serSig | sbSig);
 
         if (got & serSig) {
             struct Message *m;
@@ -1398,6 +1730,7 @@ int main(void)
                 serialRead();
             }
         }
+        if (sbSig && (got & sbSig)) sbEvents();
         if (got & winSig) {
             struct IntuiMessage *im;
             while ((im = (struct IntuiMessage *)GetMsg(win->UserPort)) != NULL) {
@@ -1405,6 +1738,7 @@ int main(void)
                 UWORD code = im->Code, qual = im->Qualifier;
                 WORD mx = im->MouseX, my = im->MouseY;
                 ReplyMsg((struct Message *)im);
+                if (cls != IDCMP_INTUITICKS && cls != IDCMP_REFRESHWINDOW) idleTicks = 0;
                 switch (cls) {
                 case IDCMP_CLOSEWINDOW: running = FALSE; break;
                 case IDCMP_REFRESHWINDOW:
@@ -1434,6 +1768,7 @@ int main(void)
 done:
     if (serOpen) serialSend("ATRX\rATRA0\r\r");        /* Ende = Radio aus, Meldungen abbestellen */
     serialStop();
+    killStandby();
     if (win) CloseWindow(win);
     if (topazFont) CloseFont(topazFont);
     if (ownScreen) CloseScreen(ownScreen);

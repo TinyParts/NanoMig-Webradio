@@ -27,6 +27,7 @@ int  radio_current(void);               // station that is playing or being conn
 const char *radio_title(void);          // last stream title (may be empty)
 void radio_set_volume(int percent);     // 0..100
 void radio_at_command(const char *cmd); // modem command atr... (text after atr)
+void radio_time_set(uint32_t utc, int tz_hours);  // called by the SNTP client: seconds since 1970 (UTC)
 
 #endif
 

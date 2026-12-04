@@ -231,7 +231,7 @@ index 64d3ae6..743d120 100644
  #define INCLUDE_xTaskGetSchedulerState          0
  #define INCLUDE_xTaskGetCurrentTaskHandle       1
 diff --git a/src/rp2040/mcu_hw.c b/src/rp2040/mcu_hw.c
-index 1d33163..5db091d 100644
+index 1d33163..12b6049 100644
 --- a/src/rp2040/mcu_hw.c
 +++ b/src/rp2040/mcu_hw.c
 @@ -639,6 +639,10 @@ void mcu_hw_spi_end() {
@@ -245,6 +245,22 @@ index 1d33163..5db091d 100644
  unsigned char mcu_hw_spi_tx_u08(unsigned char b) {
    unsigned char retval;  spi_write_read_blocking(SPI_BUS, &b, &retval, 1);
    return retval;
+@@ -785,8 +789,15 @@ static void netif_status_callback(struct netif *netif) {
+ /* Number of seconds between 1970 and Feb 7, 2036 06:28:16 UTC (epoch 1) */
+ #define DIFF_SEC_1970_2036          ((u32_t)2085978496L)
+ 
++#ifdef RADIO_ENABLE
++#include "../radio.h"
++#endif
++
+ void sntp_set_system_time(u32_t sec) {
+   debugf("%s(%lu)", __FUNCTION__, sec);
++#ifdef RADIO_ENABLE
++  radio_time_set(sec, inifile_config_get_int("ntp", "timezone", 0));   // clock for the Amiga radio program
++#endif
+ 
+   time_t ut = sec + 3600 * inifile_config_get_int("ntp", "timezone", 0);
+   struct tm* timeinfo = gmtime(&ut);
 diff --git a/src/sysctrl.c b/src/sysctrl.c
 index 4c544fe..8b380de 100644
 --- a/src/sysctrl.c

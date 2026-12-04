@@ -15,7 +15,10 @@ Projektseite: <https://github.com/TinyParts/NanoMig-Webradio>
 
 - 53 Sender aus Österreich, Deutschland und der Schweiz in einer Textdatei auf der SD-Karte (`Radiosender.txt`), frei änderbar
 - Programm „Radio": Senderliste mit Scrollbalken und Mausrad, Titelanzeige (Laufschrift),
-  Pegelanzeige, Lautstärke, Mute, Mono/Stereo, Anzahl der Sender
+  Pegelanzeige, Lautstärke, Mute, Mono/Stereo, Anzahl der Sender, Uhrzeit in der Kopfleiste und eine Standby-Uhr
+  (große Uhr mit Datum, Sender und Titel nach 2 Minuten ohne Bedienung)
+- **Lieblinge** (Stern am Sender, Filter „nur Lieblinge“) und **helles/dunkles Thema**; der Pico merkt sich beides in `Radio.ini` auf der SD-Karte
+- **Schaltplan** für das Steckbrett (Pico, Tang Nano, Joystick-Ports, Laufwerk-Summer): [docs/Verkabelung.md](docs/Verkabelung.md)
 - **Zwei Darstellungen:** als Fenster auf der Workbench, oder als **eigenständiges Radio** (Diskette einlegen, Konfiguration wählen,
   Radio spielt, ohne Workbench) mit Vollbild-Oberfläche (640x256 mit 16 Farben, Länderkennzeichen, Pegel in Farbe)
 - Läuft parallel zu Spielen und zur Workbench, auch bei SD-Karten-Zugriffen (getestet: mehrere Minuten ohne Aussetzer)
@@ -39,7 +42,7 @@ Projektseite: <https://github.com/TinyParts/NanoMig-Webradio>
    ```
    Das ersetzt nur den Core am Anfang des Flash. Die Kickstart-ROMs weiter hinten bleiben unberührt.
 2. **Pico flashen:** Tang stromlos machen, **BOOTSEL** am Pico halten, Pico per USB an den PC, die Datei
-   `pico-firmware/release/fpga_companion_PICO2_radio_v3.uf2` auf das Laufwerk `RPI-RP2` kopieren.
+   `pico-firmware/release/fpga_companion_PICO2_radio_v5.uf2` auf das Laufwerk `RPI-RP2` kopieren.
    (Nie Pico-USB und Tang-Strom gleichzeitig anschließen.)
 3. **SD-Karte:**
    - `sd-card/Radiosender.txt` in das Hauptverzeichnis kopieren
@@ -82,7 +85,11 @@ und die WLAN-Funktionen bleiben erhalten.
 | Cursor hoch/runter, Mausrad, Scrollbalken | Liste durchblättern |
 | Lauter, Leiser, Klick in den Lautstärkebalken, `+` und `-` | Lautstärke |
 | Mute, Taste `M` | Ton aus/an |
+| Taste `U` | Standby-Uhr sofort anzeigen (Maus, Taste oder Mausrad holt das Radio zurück) |
 | Stereo / Mono | Umschalten auf Mono (Knopf zeigt die gewählte Betriebsart) |
+| Stern rechts in der Senderzeile, Taste `F` | Sender als Liebling markieren/entfernen (Pico speichert in `Radio.ini`) |
+| Knopf „Lieblinge“, Taste `L` | Liste auf Lieblinge beschränken / wieder alle Sender zeigen |
+| Knopf „Hell“/„Dunkel“, Taste `T` | Zwischen dunklem und hellem Thema wechseln (nur Vollbild-Oberfläche; die Standby-Uhr bleibt dunkel) |
 | Taste `R` | Senderliste neu aus `Radiosender.txt` laden |
 | Ende, `Q`, `Esc` | Radio ausschalten und beenden |
 

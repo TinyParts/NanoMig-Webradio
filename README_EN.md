@@ -15,7 +15,11 @@ Project page: <https://github.com/TinyParts/NanoMig-Webradio>
 
 - 53 German-language stations (AT, DE, CH) in a text file on the SD card (`Radiosender.txt`), freely editable
 - Program "Radio": station list with scroll bar and mouse wheel, stream title (scrolling), level meter,
-  volume, mute, mono/stereo
+  volume, mute, mono/stereo, clock in the top bar and a standby clock (big clock with date, station and title after
+  2 minutes without input; mouse, key or wheel brings the radio back, key `U` starts it at once)
+- **Favourites** (star at the right of each station row, "favourites only" filter, key `F` / `L`) and a **light/dark theme** (key `T`, full-screen UI only);
+  the Pico remembers both in `Radio.ini` on the SD card
+- **Wiring plan** for the breadboard (Pico, Tang Nano, joystick ports, drive buzzer): [docs/Verkabelung.md](docs/Verkabelung.md)
 - **Two modes:** window on Workbench, or **standalone radio** (insert the disk, select the configuration, it plays, no Workbench)
   with a full-screen UI (640x256, 16 colors, country badges, colored level meter)
 - Keeps playing while Workbench or games access the SD card
@@ -31,7 +35,7 @@ with AT modem, and companion v1.4.33), your own Workbench installation (not incl
 1. Flash the core: `openFPGALoader -b tangnano20k -f core/release/NanoMig_PicoRadio_v0.18.fs`
    (replaces the core at the start of the flash; the Kickstart ROMs further back stay untouched).
 2. Flash the Pico: power the Tang off, hold BOOTSEL, connect the Pico to the PC, copy
-   `pico-firmware/release/fpga_companion_PICO2_radio_v3.uf2` to the `RPI-RP2` drive.
+   `pico-firmware/release/fpga_companion_PICO2_radio_v5.uf2` to the `RPI-RP2` drive.
    Never connect the Pico USB and Tang power at the same time.
 3. SD card: copy `sd-card/Radiosender.txt` to the root.
 4. Choose one of two ways:

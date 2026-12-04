@@ -1,0 +1,1173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 2420" width="1700" height="2420" role="img"><title>Verkabelung Draufsicht</title>
+<rect width="1700" height="2420" fill="#f7f6f2"/>
+<text x="30.0" y="22.0" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#1c1c1c" text-anchor="start" dominant-baseline="central">Amiga-FPGA: Verkabelung Draufsicht, ohne 74HC4050, ohne 5 V auf DB9 Pin 7, mit Laufwerk-Summer</text>
+<text x="30.0" y="42.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#1c1c1c" text-anchor="start" dominant-baseline="central">Hinten oben: Hub mit DB9. Pico links (USB vorn), Steckbrett mitte (Spalte 30 links, Reihen a-e hinten), Nano rechts, um 180 Grad gedreht (HDMI hinten, USB-C vorn). Zahl = Kabelnummer (Tabelle unten).</text>
+<rect x="420.0" y="760.0" width="656.0" height="395.5" rx="8" fill="#efe9dc" stroke="#b9ad92" stroke-width="2"/>
+<rect x="426.0" y="940.8" width="644.0" height="22.0" rx="3" fill="#d9d1be" stroke="#c3b99f" stroke-width="1"/>
+<circle cx="1042.3" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<text x="1042.3" y="824.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">1</text>
+<circle cx="1042.3" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="1042.3" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="1022.0" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="1001.6" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="981.3" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<text x="961.0" y="824.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">5</text>
+<circle cx="961.0" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="961.0" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="940.7" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="920.4" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="900.0" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="879.7" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<text x="859.4" y="824.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">10</text>
+<circle cx="859.4" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="859.4" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="839.1" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="818.8" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="798.4" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="778.1" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<text x="757.8" y="824.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">15</text>
+<circle cx="757.8" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="757.8" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="737.5" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="717.2" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="696.8" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="676.5" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<text x="656.2" y="824.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">20</text>
+<circle cx="656.2" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="656.2" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="635.9" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="615.6" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="595.2" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="574.9" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<text x="554.6" y="824.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">25</text>
+<circle cx="554.6" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="554.6" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="534.3" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="514.0" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="493.6" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="473.3" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="840.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="860.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="880.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="901.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="921.3" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="982.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="1002.6" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="1022.9" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="1043.2" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="1063.5" r="2.1" fill="#4b4b4b"/>
+<text x="453.0" y="824.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">30</text>
+<circle cx="453.0" cy="778.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="798.0" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="1111.5" r="2.1" fill="#4b4b4b"/>
+<circle cx="453.0" cy="1131.5" r="2.1" fill="#4b4b4b"/>
+<text x="430.0" y="840.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">a</text>
+<text x="430.0" y="860.3" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">b</text>
+<text x="430.0" y="880.6" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">c</text>
+<text x="430.0" y="901.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">d</text>
+<text x="430.0" y="921.3" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">e</text>
+<text x="430.0" y="982.2" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">f</text>
+<text x="430.0" y="1002.6" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">g</text>
+<text x="430.0" y="1022.9" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">h</text>
+<text x="430.0" y="1043.2" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">i</text>
+<text x="430.0" y="1063.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">j</text>
+<line x1="432.0" y1="769.0" x2="1064.0" y2="769.0" stroke="#1e66f5" stroke-width="1.5"/>
+<line x1="432.0" y1="807.0" x2="1064.0" y2="807.0" stroke="#d32f2f" stroke-width="1.5"/>
+<line x1="432.0" y1="1102.5" x2="1064.0" y2="1102.5" stroke="#d32f2f" stroke-width="1.5"/>
+<line x1="432.0" y1="1140.5" x2="1064.0" y2="1140.5" stroke="#1e66f5" stroke-width="1.5"/>
+<text x="412.0" y="778.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#1c1c1c" text-anchor="end" dominant-baseline="central">GND</text>
+<text x="412.0" y="798.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#1c1c1c" text-anchor="end" dominant-baseline="central">+5V</text>
+<text x="412.0" y="1111.5" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#1c1c1c" text-anchor="end" dominant-baseline="central">+5V</text>
+<text x="412.0" y="1131.5" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#1c1c1c" text-anchor="end" dominant-baseline="central">GND</text>
+<text x="748.0" y="752.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">HINTEN</text>
+<text x="748.0" y="1165.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">VORN</text>
+<rect x="130.0" y="800.0" width="168.0" height="408.0" rx="5" fill="#2e7d32" stroke="#1b4d1e" stroke-width="2"/>
+<rect x="186.0" y="1205.0" width="56.0" height="17.4" rx="2" fill="#cfd8dc" stroke="#78909c" stroke-width="1.5"/>
+<text x="214.0" y="950.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">Pico 2 W</text>
+<text x="214.0" y="1232.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">USB (flashen)</text>
+<circle cx="285.1" cy="1197.0" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="1176.7" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="1156.4" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="272.1" y="1156.4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">GND (Pin 3)</text>
+<circle cx="285.1" cy="1136.1" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="272.1" y="1136.1" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">GP2 (Pin 4)</text>
+<circle cx="285.1" cy="1115.8" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="272.1" y="1115.8" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">GP3 (Pin 5)</text>
+<circle cx="285.1" cy="1095.4" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="1075.1" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="1054.8" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="1034.5" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="1014.2" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="993.8" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="973.5" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="953.2" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="932.9" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="912.6" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="892.2" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="871.9" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="851.6" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="831.3" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="285.1" cy="811.0" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="811.0" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="155.9" y="811.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">GP16 (Pin 21)</text>
+<circle cx="142.9" cy="831.3" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="155.9" y="831.3" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">GP17 (Pin 22)</text>
+<circle cx="142.9" cy="851.6" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="871.9" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="155.9" y="871.9" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">GP18 (Pin 24)</text>
+<circle cx="142.9" cy="892.2" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="155.9" y="892.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">GP19 (Pin 25)</text>
+<circle cx="142.9" cy="912.6" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="932.9" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="953.2" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="973.5" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="155.9" y="973.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">GP22 (Pin 29)</text>
+<circle cx="142.9" cy="993.8" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="1014.2" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="1034.5" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="1054.8" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="1075.1" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="1095.4" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="1115.8" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="1136.1" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="1156.4" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="142.9" cy="1176.7" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="155.9" y="1176.7" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">VSYS (Pin 39)</text>
+<circle cx="142.9" cy="1197.0" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="1450.0" y="740.0" width="180.4" height="432.3" rx="6" fill="#0d5c8f" stroke="#08324d" stroke-width="2"/>
+<rect x="1505.0" y="1124.3" width="71.2" height="60.8" rx="3" fill="#b0bec5" stroke="#546e7a" stroke-width="1.5"/>
+<text x="1540.2" y="1198.3" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">USB-C (Strom, nach vorn)</text>
+<rect x="1480.4" y="749.6" width="120.0" height="92.8" rx="3" fill="#b0bec5" stroke="#546e7a" stroke-width="1.5"/>
+<text x="1540.2" y="800.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">HDMI (nach hinten)</text>
+<text x="1540.2" y="726.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">TANG NANO 20K</text>
+<circle cx="1458.9" cy="1151.8" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1471.9" y="1151.8" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">5V</text>
+<circle cx="1621.5" cy="1151.8" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1607.5" y="1151.8" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">P2 73</text>
+<circle cx="1458.9" cy="1131.4" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1471.9" y="1131.4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">GND</text>
+<circle cx="1621.5" cy="1131.4" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1607.5" y="1131.4" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">P2 74</text>
+<circle cx="1458.9" cy="1111.1" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1621.5" cy="1111.1" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1458.9" cy="1090.8" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1621.5" cy="1090.8" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1458.9" cy="1070.5" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1471.9" y="1070.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">42 MISO</text>
+<circle cx="1621.5" cy="1070.5" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1607.5" y="1070.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">P2 77</text>
+<circle cx="1458.9" cy="1050.2" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1471.9" y="1050.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">41 MOSI</text>
+<circle cx="1621.5" cy="1050.2" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1458.9" cy="1029.8" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1471.9" y="1029.8" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">56 CSn</text>
+<circle cx="1621.5" cy="1029.8" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1458.9" cy="1009.5" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1471.9" y="1009.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">54 SCK</text>
+<circle cx="1621.5" cy="1009.5" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1607.5" y="1009.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">P1 27</text>
+<circle cx="1458.9" cy="989.2" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1471.9" y="989.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">51 IRQn</text>
+<circle cx="1621.5" cy="989.2" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1607.5" y="989.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">P1 28</text>
+<circle cx="1458.9" cy="968.9" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1621.5" cy="968.9" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1607.5" y="968.9" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">P1 25</text>
+<circle cx="1458.9" cy="948.6" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1621.5" cy="948.6" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1607.5" y="948.6" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">P1 26</text>
+<circle cx="1458.9" cy="928.2" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1471.9" y="928.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">49 P2</text>
+<circle cx="1621.5" cy="928.2" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1607.5" y="928.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">P1 29</text>
+<circle cx="1458.9" cy="907.9" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1621.5" cy="907.9" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1607.5" y="907.9" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">P1 30</text>
+<circle cx="1458.9" cy="887.6" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1621.5" cy="887.6" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1607.5" y="887.6" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="end" dominant-baseline="central">P2 31</text>
+<circle cx="1458.9" cy="867.3" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1621.5" cy="867.3" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1458.9" cy="847.0" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1621.5" cy="847.0" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1458.9" cy="826.6" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1621.5" cy="826.6" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1458.9" cy="806.3" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1621.5" cy="806.3" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1458.9" cy="786.0" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1471.9" y="786.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">53 Summer</text>
+<circle cx="1621.5" cy="786.0" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<circle cx="1458.9" cy="765.7" r="3.2" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1471.9" y="765.7" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#ffffff" stroke="#0a2233" stroke-opacity=".75" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke" text-anchor="start" dominant-baseline="central">52 P2</text>
+<circle cx="1621.5" cy="765.7" r="3.2" fill="#8a7a4a" stroke="#7a5d10" stroke-width="1"/>
+<rect x="350.0" y="140.0" width="768.0" height="112.0" rx="6" fill="#2f2f2f" stroke="#000" stroke-width="2"/>
+<text x="734.0" y="154.0" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#ffffff" text-anchor="middle" dominant-baseline="central">USB-Hub 4-Port (Ports zur Rueckwand)</text>
+<rect x="460.0" y="228.0" width="80.0" height="14.0" rx="2" fill="#555" stroke="#111" stroke-width="1"/>
+<rect x="620.0" y="228.0" width="80.0" height="14.0" rx="2" fill="#555" stroke="#111" stroke-width="1"/>
+<rect x="780.0" y="228.0" width="80.0" height="14.0" rx="2" fill="#555" stroke="#111" stroke-width="1"/>
+<rect x="940.0" y="228.0" width="80.0" height="14.0" rx="2" fill="#555" stroke="#111" stroke-width="1"/>
+<rect x="362.0" y="216.0" width="328.0" height="176.0" rx="10" fill="#b0bec5" stroke="#546e7a" stroke-width="2"/>
+<text x="372.0" y="234.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="start" dominant-baseline="central">DB9 Port 2 (direkt, 1 kOhm)</text>
+<text x="372.0" y="252.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Loetseite, von innen gesehen</text>
+<path d="M 372.0 296.0 L 680.0 296.0 L 662.0 390.0 L 390.0 390.0 Z" fill="#dfe5e8" stroke="#546e7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="406.0" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">n.c.</text>
+<text x="436.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">Feuer 2</text>
+<text x="466.0" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">rechts</text>
+<text x="496.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">GND</text>
+<text x="526.0" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">links</text>
+<text x="556.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">n.c.</text>
+<text x="586.0" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">runter</text>
+<text x="616.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">Feuer</text>
+<text x="646.0" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">hoch</text>
+<rect x="756.0" y="216.0" width="392.0" height="176.0" rx="10" fill="#b0bec5" stroke="#546e7a" stroke-width="2"/>
+<text x="766.0" y="234.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="start" dominant-baseline="central">DB9 Port 1 (direkt, 1 kOhm)</text>
+<text x="766.0" y="252.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Loetseite, von innen gesehen</text>
+<path d="M 766.0 296.0 L 1138.0 296.0 L 1120.0 390.0 L 784.0 390.0 Z" fill="#dfe5e8" stroke="#546e7a" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="800.0" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">n.c.</text>
+<text x="838.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">Feuer 2</text>
+<text x="876.0" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">rechts</text>
+<text x="914.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">GND</text>
+<text x="952.0" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">links</text>
+<text x="990.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">n.c.</text>
+<text x="1028.0" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">runter</text>
+<text x="1066.0" y="345.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">Feuer</text>
+<text x="1104.0" y="286.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">hoch</text>
+<rect x="433.3" y="1189.5" width="141.0" height="136.0" rx="3" fill="#2e7d32" stroke="#1b4d1e" stroke-width="1.5"/>
+<rect x="447.3" y="1285.5" width="113.0" height="54.0" rx="3" fill="#cfd8dc" stroke="#78909c" stroke-width="1.5"/>
+<text x="503.8" y="1249.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">USB-A-Platine (frei)</text>
+<circle cx="473.3" cy="1201.5" r="3.4" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="473.3" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">5V</text>
+<circle cx="493.6" cy="1201.5" r="3.4" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="493.6" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">D-</text>
+<circle cx="514.0" cy="1201.5" r="3.4" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="514.0" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">D+</text>
+<circle cx="534.3" cy="1201.5" r="3.4" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="534.3" y="1215.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">GND</text>
+<path d="M 350.0 196.0 L 310.0 196.0 L 310.0 1381.5 L 503.8 1381.5 L 503.8 1335.5" fill="none" stroke="#000" stroke-opacity=".3" stroke-width="6" stroke-linejoin="round"/>
+<path d="M 350.0 196.0 L 310.0 196.0 L 310.0 1381.5 L 503.8 1381.5 L 503.8 1335.5" fill="none" stroke="#546e7a" stroke-width="4" stroke-linejoin="round"/>
+<text x="533.8" y="1397.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Hub-Kabel (20 cm) zur USB-A-Buchse</text>
+<path d="M 453.0 1111.5 L 453.0 1063.5" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(453.0 1085.1) rotate(-90.0)"><rect x="-11" y="-4" width="22" height="8" rx="2" fill="#37474f" stroke="#000"/><rect x="5" y="-4" width="3" height="8" fill="#cfd8dc"/></g>
+<text x="462.0" y="1087.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">D1</text>
+<path d="M 142.9 811.0 L 20.0 811.0 L 20.0 1520.0 L 1161.0 1520.0 L 1161.0 1070.5 L 1199.8 1070.5 A 3.2 3.2 0 0 1 1206.2 1070.5 L 1213.8 1070.5 A 3.2 3.2 0 0 1 1220.2 1070.5 L 1227.8 1070.5 A 3.2 3.2 0 0 1 1234.2 1070.5 L 1241.8 1070.5 A 3.2 3.2 0 0 1 1248.2 1070.5 L 1255.8 1070.5 A 3.2 3.2 0 0 1 1262.2 1070.5 L 1269.8 1070.5 A 3.2 3.2 0 0 1 1276.2 1070.5 L 1297.8 1070.5 A 3.2 3.2 0 0 1 1304.2 1070.5 L 1311.8 1070.5 A 3.2 3.2 0 0 1 1318.2 1070.5 L 1353.8 1070.5 A 3.2 3.2 0 0 1 1360.2 1070.5 L 1458.9 1070.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 142.9 811.0 L 20.0 811.0 L 20.0 1520.0 L 1161.0 1520.0 L 1161.0 1070.5 L 1199.8 1070.5 A 3.2 3.2 0 0 1 1206.2 1070.5 L 1213.8 1070.5 A 3.2 3.2 0 0 1 1220.2 1070.5 L 1227.8 1070.5 A 3.2 3.2 0 0 1 1234.2 1070.5 L 1241.8 1070.5 A 3.2 3.2 0 0 1 1248.2 1070.5 L 1255.8 1070.5 A 3.2 3.2 0 0 1 1262.2 1070.5 L 1269.8 1070.5 A 3.2 3.2 0 0 1 1276.2 1070.5 L 1297.8 1070.5 A 3.2 3.2 0 0 1 1304.2 1070.5 L 1311.8 1070.5 A 3.2 3.2 0 0 1 1318.2 1070.5 L 1353.8 1070.5 A 3.2 3.2 0 0 1 1360.2 1070.5 L 1458.9 1070.5 " fill="none" stroke="#00796b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 142.9 831.3 L 36.0 831.3 L 36.0 1502.0 L 1133.0 1502.0 L 1133.0 1029.8 L 1199.8 1029.8 A 3.2 3.2 0 0 1 1206.2 1029.8 L 1213.8 1029.8 A 3.2 3.2 0 0 1 1220.2 1029.8 L 1227.8 1029.8 A 3.2 3.2 0 0 1 1234.2 1029.8 L 1241.8 1029.8 A 3.2 3.2 0 0 1 1248.2 1029.8 L 1255.8 1029.8 A 3.2 3.2 0 0 1 1262.2 1029.8 L 1269.8 1029.8 A 3.2 3.2 0 0 1 1276.2 1029.8 L 1297.8 1029.8 A 3.2 3.2 0 0 1 1304.2 1029.8 L 1311.8 1029.8 A 3.2 3.2 0 0 1 1318.2 1029.8 L 1353.8 1029.8 A 3.2 3.2 0 0 1 1360.2 1029.8 L 1458.9 1029.8 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 142.9 831.3 L 36.0 831.3 L 36.0 1502.0 L 1133.0 1502.0 L 1133.0 1029.8 L 1199.8 1029.8 A 3.2 3.2 0 0 1 1206.2 1029.8 L 1213.8 1029.8 A 3.2 3.2 0 0 1 1220.2 1029.8 L 1227.8 1029.8 A 3.2 3.2 0 0 1 1234.2 1029.8 L 1241.8 1029.8 A 3.2 3.2 0 0 1 1248.2 1029.8 L 1255.8 1029.8 A 3.2 3.2 0 0 1 1262.2 1029.8 L 1269.8 1029.8 A 3.2 3.2 0 0 1 1276.2 1029.8 L 1297.8 1029.8 A 3.2 3.2 0 0 1 1304.2 1029.8 L 1311.8 1029.8 A 3.2 3.2 0 0 1 1318.2 1029.8 L 1353.8 1029.8 A 3.2 3.2 0 0 1 1360.2 1029.8 L 1458.9 1029.8 " fill="none" stroke="#9e7d00" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 142.9 871.9 L 52.0 871.9 L 52.0 1484.0 L 1119.0 1484.0 L 1119.0 1009.5 L 1199.8 1009.5 A 3.2 3.2 0 0 1 1206.2 1009.5 L 1213.8 1009.5 A 3.2 3.2 0 0 1 1220.2 1009.5 L 1227.8 1009.5 A 3.2 3.2 0 0 1 1234.2 1009.5 L 1241.8 1009.5 A 3.2 3.2 0 0 1 1248.2 1009.5 L 1269.8 1009.5 A 3.2 3.2 0 0 1 1276.2 1009.5 L 1297.8 1009.5 A 3.2 3.2 0 0 1 1304.2 1009.5 L 1311.8 1009.5 A 3.2 3.2 0 0 1 1318.2 1009.5 L 1353.8 1009.5 A 3.2 3.2 0 0 1 1360.2 1009.5 L 1458.9 1009.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 142.9 871.9 L 52.0 871.9 L 52.0 1484.0 L 1119.0 1484.0 L 1119.0 1009.5 L 1199.8 1009.5 A 3.2 3.2 0 0 1 1206.2 1009.5 L 1213.8 1009.5 A 3.2 3.2 0 0 1 1220.2 1009.5 L 1227.8 1009.5 A 3.2 3.2 0 0 1 1234.2 1009.5 L 1241.8 1009.5 A 3.2 3.2 0 0 1 1248.2 1009.5 L 1269.8 1009.5 A 3.2 3.2 0 0 1 1276.2 1009.5 L 1297.8 1009.5 A 3.2 3.2 0 0 1 1304.2 1009.5 L 1311.8 1009.5 A 3.2 3.2 0 0 1 1318.2 1009.5 L 1353.8 1009.5 A 3.2 3.2 0 0 1 1360.2 1009.5 L 1458.9 1009.5 " fill="none" stroke="#757575" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 142.9 892.2 L 68.0 892.2 L 68.0 1466.0 L 1115.8 1466.0 A 3.2 3.2 0 0 1 1122.2 1466.0 L 1129.8 1466.0 A 3.2 3.2 0 0 1 1136.2 1466.0 L 1147.0 1466.0 L 1147.0 1050.2 L 1199.8 1050.2 A 3.2 3.2 0 0 1 1206.2 1050.2 L 1213.8 1050.2 A 3.2 3.2 0 0 1 1220.2 1050.2 L 1227.8 1050.2 A 3.2 3.2 0 0 1 1234.2 1050.2 L 1241.8 1050.2 A 3.2 3.2 0 0 1 1248.2 1050.2 L 1255.8 1050.2 A 3.2 3.2 0 0 1 1262.2 1050.2 L 1269.8 1050.2 A 3.2 3.2 0 0 1 1276.2 1050.2 L 1297.8 1050.2 A 3.2 3.2 0 0 1 1304.2 1050.2 L 1311.8 1050.2 A 3.2 3.2 0 0 1 1318.2 1050.2 L 1353.8 1050.2 A 3.2 3.2 0 0 1 1360.2 1050.2 L 1458.9 1050.2 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 142.9 892.2 L 68.0 892.2 L 68.0 1466.0 L 1115.8 1466.0 A 3.2 3.2 0 0 1 1122.2 1466.0 L 1129.8 1466.0 A 3.2 3.2 0 0 1 1136.2 1466.0 L 1147.0 1466.0 L 1147.0 1050.2 L 1199.8 1050.2 A 3.2 3.2 0 0 1 1206.2 1050.2 L 1213.8 1050.2 A 3.2 3.2 0 0 1 1220.2 1050.2 L 1227.8 1050.2 A 3.2 3.2 0 0 1 1234.2 1050.2 L 1241.8 1050.2 A 3.2 3.2 0 0 1 1248.2 1050.2 L 1255.8 1050.2 A 3.2 3.2 0 0 1 1262.2 1050.2 L 1269.8 1050.2 A 3.2 3.2 0 0 1 1276.2 1050.2 L 1297.8 1050.2 A 3.2 3.2 0 0 1 1304.2 1050.2 L 1311.8 1050.2 A 3.2 3.2 0 0 1 1318.2 1050.2 L 1353.8 1050.2 A 3.2 3.2 0 0 1 1360.2 1050.2 L 1458.9 1050.2 " fill="none" stroke="#303f9f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 142.9 973.5 L 84.0 973.5 L 84.0 1448.0 L 1105.0 1448.0 L 1105.0 989.2 L 1199.8 989.2 A 3.2 3.2 0 0 1 1206.2 989.2 L 1213.8 989.2 A 3.2 3.2 0 0 1 1220.2 989.2 L 1227.8 989.2 A 3.2 3.2 0 0 1 1234.2 989.2 L 1269.8 989.2 A 3.2 3.2 0 0 1 1276.2 989.2 L 1297.8 989.2 A 3.2 3.2 0 0 1 1304.2 989.2 L 1311.8 989.2 A 3.2 3.2 0 0 1 1318.2 989.2 L 1353.8 989.2 A 3.2 3.2 0 0 1 1360.2 989.2 L 1458.9 989.2 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 142.9 973.5 L 84.0 973.5 L 84.0 1448.0 L 1105.0 1448.0 L 1105.0 989.2 L 1199.8 989.2 A 3.2 3.2 0 0 1 1206.2 989.2 L 1213.8 989.2 A 3.2 3.2 0 0 1 1220.2 989.2 L 1227.8 989.2 A 3.2 3.2 0 0 1 1234.2 989.2 L 1269.8 989.2 A 3.2 3.2 0 0 1 1276.2 989.2 L 1297.8 989.2 A 3.2 3.2 0 0 1 1304.2 989.2 L 1311.8 989.2 A 3.2 3.2 0 0 1 1318.2 989.2 L 1353.8 989.2 A 3.2 3.2 0 0 1 1360.2 989.2 L 1458.9 989.2 " fill="none" stroke="#827717" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 142.9 1176.7 L 106.0 1176.7 L 106.0 1258.0 L 396.0 1258.0 L 396.0 1043.2 L 453.0 1043.2 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 142.9 1176.7 L 106.0 1176.7 L 106.0 1258.0 L 396.0 1258.0 L 396.0 1043.2 L 453.0 1043.2 " fill="none" stroke="#ff7043" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 285.1 1136.1 L 336.0 1136.1 L 336.0 1165.5 L 352.8 1165.5 A 3.2 3.2 0 0 1 359.2 1165.5 L 392.8 1165.5 A 3.2 3.2 0 0 1 399.2 1165.5 L 470.1 1165.5 A 3.2 3.2 0 0 1 476.5 1165.5 L 514.0 1165.5 L 514.0 1201.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 285.1 1136.1 L 336.0 1136.1 L 336.0 1165.5 L 352.8 1165.5 A 3.2 3.2 0 0 1 359.2 1165.5 L 392.8 1165.5 A 3.2 3.2 0 0 1 399.2 1165.5 L 470.1 1165.5 A 3.2 3.2 0 0 1 476.5 1165.5 L 514.0 1165.5 L 514.0 1201.5 " fill="none" stroke="#43a047" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 285.1 1115.8 L 356.0 1115.8 L 356.0 1173.5 L 392.8 1173.5 A 3.2 3.2 0 0 1 399.2 1173.5 L 470.1 1173.5 A 3.2 3.2 0 0 1 476.5 1173.5 L 493.6 1173.5 L 493.6 1201.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 285.1 1115.8 L 356.0 1115.8 L 356.0 1173.5 L 392.8 1173.5 A 3.2 3.2 0 0 1 399.2 1173.5 L 470.1 1173.5 A 3.2 3.2 0 0 1 476.5 1173.5 L 493.6 1173.5 L 493.6 1201.5 " fill="none" stroke="#9aa7ae" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 285.1 1156.4 L 332.8 1156.4 A 3.2 3.2 0 0 1 339.2 1156.4 L 352.8 1156.4 A 3.2 3.2 0 0 1 359.2 1156.4 L 376.0 1156.4 L 376.0 1131.5 L 392.8 1131.5 A 3.2 3.2 0 0 1 399.2 1131.5 L 453.0 1131.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 285.1 1156.4 L 332.8 1156.4 A 3.2 3.2 0 0 1 339.2 1156.4 L 352.8 1156.4 A 3.2 3.2 0 0 1 359.2 1156.4 L 376.0 1156.4 L 376.0 1131.5 L 392.8 1131.5 A 3.2 3.2 0 0 1 399.2 1131.5 L 453.0 1131.5 " fill="none" stroke="#212121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 473.3 1201.5 L 473.3 1111.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 473.3 1201.5 L 473.3 1111.5 " fill="none" stroke="#d32f2f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 534.3 1201.5 L 534.3 1131.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 534.3 1201.5 L 534.3 1131.5 " fill="none" stroke="#212121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 717.2 778.0 L 717.2 1131.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 717.2 778.0 L 717.2 1131.5 " fill="none" stroke="#212121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1458.9 1151.8 L 1360.2 1151.8 A 3.2 3.2 0 0 0 1353.8 1151.8 L 1346.2 1151.8 A 3.2 3.2 0 0 0 1339.8 1151.8 L 1332.2 1151.8 A 3.2 3.2 0 0 0 1325.8 1151.8 L 1318.2 1151.8 A 3.2 3.2 0 0 0 1311.8 1151.8 L 1304.2 1151.8 A 3.2 3.2 0 0 0 1297.8 1151.8 L 1276.2 1151.8 A 3.2 3.2 0 0 0 1269.8 1151.8 L 1262.2 1151.8 A 3.2 3.2 0 0 0 1255.8 1151.8 L 1248.2 1151.8 A 3.2 3.2 0 0 0 1241.8 1151.8 L 1234.2 1151.8 A 3.2 3.2 0 0 0 1227.8 1151.8 L 1220.2 1151.8 A 3.2 3.2 0 0 0 1213.8 1151.8 L 1206.2 1151.8 A 3.2 3.2 0 0 0 1199.8 1151.8 L 1192.2 1151.8 A 3.2 3.2 0 0 0 1185.8 1151.8 L 1175.0 1151.8 L 1175.0 1237.5 L 1164.2 1237.5 A 3.2 3.2 0 0 0 1157.8 1237.5 L 1150.2 1237.5 A 3.2 3.2 0 0 0 1143.8 1237.5 L 1136.2 1237.5 A 3.2 3.2 0 0 0 1129.8 1237.5 L 1122.2 1237.5 A 3.2 3.2 0 0 0 1115.8 1237.5 L 1108.2 1237.5 A 3.2 3.2 0 0 0 1101.8 1237.5 L 1001.6 1237.5 L 1001.6 1111.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1458.9 1151.8 L 1360.2 1151.8 A 3.2 3.2 0 0 0 1353.8 1151.8 L 1346.2 1151.8 A 3.2 3.2 0 0 0 1339.8 1151.8 L 1332.2 1151.8 A 3.2 3.2 0 0 0 1325.8 1151.8 L 1318.2 1151.8 A 3.2 3.2 0 0 0 1311.8 1151.8 L 1304.2 1151.8 A 3.2 3.2 0 0 0 1297.8 1151.8 L 1276.2 1151.8 A 3.2 3.2 0 0 0 1269.8 1151.8 L 1262.2 1151.8 A 3.2 3.2 0 0 0 1255.8 1151.8 L 1248.2 1151.8 A 3.2 3.2 0 0 0 1241.8 1151.8 L 1234.2 1151.8 A 3.2 3.2 0 0 0 1227.8 1151.8 L 1220.2 1151.8 A 3.2 3.2 0 0 0 1213.8 1151.8 L 1206.2 1151.8 A 3.2 3.2 0 0 0 1199.8 1151.8 L 1192.2 1151.8 A 3.2 3.2 0 0 0 1185.8 1151.8 L 1175.0 1151.8 L 1175.0 1237.5 L 1164.2 1237.5 A 3.2 3.2 0 0 0 1157.8 1237.5 L 1150.2 1237.5 A 3.2 3.2 0 0 0 1143.8 1237.5 L 1136.2 1237.5 A 3.2 3.2 0 0 0 1129.8 1237.5 L 1122.2 1237.5 A 3.2 3.2 0 0 0 1115.8 1237.5 L 1108.2 1237.5 A 3.2 3.2 0 0 0 1101.8 1237.5 L 1001.6 1237.5 L 1001.6 1111.5 " fill="none" stroke="#d32f2f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1458.9 1131.4 L 1360.2 1131.4 A 3.2 3.2 0 0 0 1353.8 1131.4 L 1332.2 1131.4 A 3.2 3.2 0 0 0 1325.8 1131.4 L 1318.2 1131.4 A 3.2 3.2 0 0 0 1311.8 1131.4 L 1304.2 1131.4 A 3.2 3.2 0 0 0 1297.8 1131.4 L 1276.2 1131.4 A 3.2 3.2 0 0 0 1269.8 1131.4 L 1262.2 1131.4 A 3.2 3.2 0 0 0 1255.8 1131.4 L 1248.2 1131.4 A 3.2 3.2 0 0 0 1241.8 1131.4 L 1234.2 1131.4 A 3.2 3.2 0 0 0 1227.8 1131.4 L 1220.2 1131.4 A 3.2 3.2 0 0 0 1213.8 1131.4 L 1206.2 1131.4 A 3.2 3.2 0 0 0 1199.8 1131.4 L 1189.0 1131.4 L 1189.0 1249.5 L 1164.2 1249.5 A 3.2 3.2 0 0 0 1157.8 1249.5 L 1150.2 1249.5 A 3.2 3.2 0 0 0 1143.8 1249.5 L 1136.2 1249.5 A 3.2 3.2 0 0 0 1129.8 1249.5 L 1122.2 1249.5 A 3.2 3.2 0 0 0 1115.8 1249.5 L 1108.2 1249.5 A 3.2 3.2 0 0 0 1101.8 1249.5 L 964.2 1249.5 A 3.2 3.2 0 0 0 957.8 1249.5 L 943.9 1249.5 A 3.2 3.2 0 0 0 937.5 1249.5 L 923.6 1249.5 A 3.2 3.2 0 0 0 917.2 1249.5 L 903.2 1249.5 A 3.2 3.2 0 0 0 896.8 1249.5 L 882.9 1249.5 A 3.2 3.2 0 0 0 876.5 1249.5 L 862.6 1249.5 A 3.2 3.2 0 0 0 856.2 1249.5 L 818.8 1249.5 L 818.8 1131.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1458.9 1131.4 L 1360.2 1131.4 A 3.2 3.2 0 0 0 1353.8 1131.4 L 1332.2 1131.4 A 3.2 3.2 0 0 0 1325.8 1131.4 L 1318.2 1131.4 A 3.2 3.2 0 0 0 1311.8 1131.4 L 1304.2 1131.4 A 3.2 3.2 0 0 0 1297.8 1131.4 L 1276.2 1131.4 A 3.2 3.2 0 0 0 1269.8 1131.4 L 1262.2 1131.4 A 3.2 3.2 0 0 0 1255.8 1131.4 L 1248.2 1131.4 A 3.2 3.2 0 0 0 1241.8 1131.4 L 1234.2 1131.4 A 3.2 3.2 0 0 0 1227.8 1131.4 L 1220.2 1131.4 A 3.2 3.2 0 0 0 1213.8 1131.4 L 1206.2 1131.4 A 3.2 3.2 0 0 0 1199.8 1131.4 L 1189.0 1131.4 L 1189.0 1249.5 L 1164.2 1249.5 A 3.2 3.2 0 0 0 1157.8 1249.5 L 1150.2 1249.5 A 3.2 3.2 0 0 0 1143.8 1249.5 L 1136.2 1249.5 A 3.2 3.2 0 0 0 1129.8 1249.5 L 1122.2 1249.5 A 3.2 3.2 0 0 0 1115.8 1249.5 L 1108.2 1249.5 A 3.2 3.2 0 0 0 1101.8 1249.5 L 964.2 1249.5 A 3.2 3.2 0 0 0 957.8 1249.5 L 943.9 1249.5 A 3.2 3.2 0 0 0 937.5 1249.5 L 923.6 1249.5 A 3.2 3.2 0 0 0 917.2 1249.5 L 903.2 1249.5 A 3.2 3.2 0 0 0 896.8 1249.5 L 882.9 1249.5 A 3.2 3.2 0 0 0 876.5 1249.5 L 862.6 1249.5 A 3.2 3.2 0 0 0 856.2 1249.5 L 818.8 1249.5 L 818.8 1131.5 " fill="none" stroke="#212121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 778.1 1043.2 L 778.1 1131.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 778.1 1043.2 L 778.1 1131.5 " fill="none" stroke="#212121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1458.9 786.0 L 1360.2 786.0 A 3.2 3.2 0 0 0 1353.8 786.0 L 1091.0 786.0 L 1091.0 1225.5 L 1004.8 1225.5 A 3.2 3.2 0 0 0 998.4 1225.5 L 964.2 1225.5 A 3.2 3.2 0 0 0 957.8 1225.5 L 943.9 1225.5 A 3.2 3.2 0 0 0 937.5 1225.5 L 923.6 1225.5 A 3.2 3.2 0 0 0 917.2 1225.5 L 903.2 1225.5 A 3.2 3.2 0 0 0 896.8 1225.5 L 882.9 1225.5 A 3.2 3.2 0 0 0 876.5 1225.5 L 862.6 1225.5 A 3.2 3.2 0 0 0 856.2 1225.5 L 839.1 1225.5 L 839.1 1063.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1458.9 786.0 L 1360.2 786.0 A 3.2 3.2 0 0 0 1353.8 786.0 L 1091.0 786.0 L 1091.0 1225.5 L 1004.8 1225.5 A 3.2 3.2 0 0 0 998.4 1225.5 L 964.2 1225.5 A 3.2 3.2 0 0 0 957.8 1225.5 L 943.9 1225.5 A 3.2 3.2 0 0 0 937.5 1225.5 L 923.6 1225.5 A 3.2 3.2 0 0 0 917.2 1225.5 L 903.2 1225.5 A 3.2 3.2 0 0 0 896.8 1225.5 L 882.9 1225.5 A 3.2 3.2 0 0 0 876.5 1225.5 L 862.6 1225.5 A 3.2 3.2 0 0 0 856.2 1225.5 L 839.1 1225.5 L 839.1 1063.5 " fill="none" stroke="#ec407a" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 914.0 368.0 L 914.0 470.0 L 879.2 470.0 A 3.2 3.2 0 0 0 872.8 470.0 L 841.2 470.0 A 3.2 3.2 0 0 0 834.8 470.0 L 757.8 470.0 L 757.8 778.0 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 914.0 368.0 L 914.0 470.0 L 879.2 470.0 A 3.2 3.2 0 0 0 872.8 470.0 L 841.2 470.0 A 3.2 3.2 0 0 0 834.8 470.0 L 757.8 470.0 L 757.8 778.0 " fill="none" stroke="#212121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 838.0 368.0 L 838.0 482.0 L 859.4 482.0 L 859.4 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 838.0 368.0 L 838.0 482.0 L 859.4 482.0 L 859.4 860.3 " fill="none" stroke="#00acc1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876.0 322.0 L 876.0 494.0 L 879.7 494.0 L 879.7 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 876.0 322.0 L 876.0 494.0 L 879.7 494.0 L 879.7 860.3 " fill="none" stroke="#2fb344" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 952.0 322.0 L 952.0 506.0 L 900.0 506.0 L 900.0 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 952.0 322.0 L 952.0 506.0 L 900.0 506.0 L 900.0 860.3 " fill="none" stroke="#1e66f5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1028.0 322.0 L 1028.0 518.0 L 920.4 518.0 L 920.4 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1028.0 322.0 L 1028.0 518.0 L 920.4 518.0 L 920.4 860.3 " fill="none" stroke="#8d6e63" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1066.0 368.0 L 1066.0 530.0 L 940.7 530.0 L 940.7 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1066.0 368.0 L 1066.0 530.0 L 940.7 530.0 L 940.7 860.3 " fill="none" stroke="#8e44ad" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1104.0 322.0 L 1104.0 542.0 L 961.0 542.0 L 961.0 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1104.0 322.0 L 1104.0 542.0 L 961.0 542.0 L 961.0 860.3 " fill="none" stroke="#fb8c00" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 859.4 1022.9 L 859.4 1261.5 L 876.5 1261.5 A 3.2 3.2 0 0 1 882.9 1261.5 L 896.8 1261.5 A 3.2 3.2 0 0 1 903.2 1261.5 L 917.2 1261.5 A 3.2 3.2 0 0 1 923.6 1261.5 L 937.5 1261.5 A 3.2 3.2 0 0 1 943.9 1261.5 L 957.8 1261.5 A 3.2 3.2 0 0 1 964.2 1261.5 L 1101.8 1261.5 A 3.2 3.2 0 0 1 1108.2 1261.5 L 1115.8 1261.5 A 3.2 3.2 0 0 1 1122.2 1261.5 L 1129.8 1261.5 A 3.2 3.2 0 0 1 1136.2 1261.5 L 1143.8 1261.5 A 3.2 3.2 0 0 1 1150.2 1261.5 L 1157.8 1261.5 A 3.2 3.2 0 0 1 1164.2 1261.5 L 1203.0 1261.5 L 1203.0 918.1 L 1311.8 918.1 A 3.2 3.2 0 0 1 1318.2 918.1 L 1353.8 918.1 A 3.2 3.2 0 0 1 1360.2 918.1 L 1612.5 918.1 L 1612.5 907.9 L 1621.5 907.9 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 859.4 1022.9 L 859.4 1261.5 L 876.5 1261.5 A 3.2 3.2 0 0 1 882.9 1261.5 L 896.8 1261.5 A 3.2 3.2 0 0 1 903.2 1261.5 L 917.2 1261.5 A 3.2 3.2 0 0 1 923.6 1261.5 L 937.5 1261.5 A 3.2 3.2 0 0 1 943.9 1261.5 L 957.8 1261.5 A 3.2 3.2 0 0 1 964.2 1261.5 L 1101.8 1261.5 A 3.2 3.2 0 0 1 1108.2 1261.5 L 1115.8 1261.5 A 3.2 3.2 0 0 1 1122.2 1261.5 L 1129.8 1261.5 A 3.2 3.2 0 0 1 1136.2 1261.5 L 1143.8 1261.5 A 3.2 3.2 0 0 1 1150.2 1261.5 L 1157.8 1261.5 A 3.2 3.2 0 0 1 1164.2 1261.5 L 1203.0 1261.5 L 1203.0 918.1 L 1311.8 918.1 A 3.2 3.2 0 0 1 1318.2 918.1 L 1353.8 918.1 A 3.2 3.2 0 0 1 1360.2 918.1 L 1612.5 918.1 L 1612.5 907.9 L 1621.5 907.9 " fill="none" stroke="#00acc1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 879.7 1022.9 L 879.7 1273.5 L 896.8 1273.5 A 3.2 3.2 0 0 1 903.2 1273.5 L 917.2 1273.5 A 3.2 3.2 0 0 1 923.6 1273.5 L 937.5 1273.5 A 3.2 3.2 0 0 1 943.9 1273.5 L 957.8 1273.5 A 3.2 3.2 0 0 1 964.2 1273.5 L 1101.8 1273.5 A 3.2 3.2 0 0 1 1108.2 1273.5 L 1115.8 1273.5 A 3.2 3.2 0 0 1 1122.2 1273.5 L 1129.8 1273.5 A 3.2 3.2 0 0 1 1136.2 1273.5 L 1143.8 1273.5 A 3.2 3.2 0 0 1 1150.2 1273.5 L 1157.8 1273.5 A 3.2 3.2 0 0 1 1164.2 1273.5 L 1217.0 1273.5 L 1217.0 958.7 L 1227.8 958.7 A 3.2 3.2 0 0 1 1234.2 958.7 L 1297.8 958.7 A 3.2 3.2 0 0 1 1304.2 958.7 L 1311.8 958.7 A 3.2 3.2 0 0 1 1318.2 958.7 L 1353.8 958.7 A 3.2 3.2 0 0 1 1360.2 958.7 L 1612.5 958.7 L 1612.5 948.6 L 1621.5 948.6 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 879.7 1022.9 L 879.7 1273.5 L 896.8 1273.5 A 3.2 3.2 0 0 1 903.2 1273.5 L 917.2 1273.5 A 3.2 3.2 0 0 1 923.6 1273.5 L 937.5 1273.5 A 3.2 3.2 0 0 1 943.9 1273.5 L 957.8 1273.5 A 3.2 3.2 0 0 1 964.2 1273.5 L 1101.8 1273.5 A 3.2 3.2 0 0 1 1108.2 1273.5 L 1115.8 1273.5 A 3.2 3.2 0 0 1 1122.2 1273.5 L 1129.8 1273.5 A 3.2 3.2 0 0 1 1136.2 1273.5 L 1143.8 1273.5 A 3.2 3.2 0 0 1 1150.2 1273.5 L 1157.8 1273.5 A 3.2 3.2 0 0 1 1164.2 1273.5 L 1217.0 1273.5 L 1217.0 958.7 L 1227.8 958.7 A 3.2 3.2 0 0 1 1234.2 958.7 L 1297.8 958.7 A 3.2 3.2 0 0 1 1304.2 958.7 L 1311.8 958.7 A 3.2 3.2 0 0 1 1318.2 958.7 L 1353.8 958.7 A 3.2 3.2 0 0 1 1360.2 958.7 L 1612.5 958.7 L 1612.5 948.6 L 1621.5 948.6 " fill="none" stroke="#2fb344" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 900.0 1022.9 L 900.0 1285.5 L 917.2 1285.5 A 3.2 3.2 0 0 1 923.6 1285.5 L 937.5 1285.5 A 3.2 3.2 0 0 1 943.9 1285.5 L 957.8 1285.5 A 3.2 3.2 0 0 1 964.2 1285.5 L 1101.8 1285.5 A 3.2 3.2 0 0 1 1108.2 1285.5 L 1115.8 1285.5 A 3.2 3.2 0 0 1 1122.2 1285.5 L 1129.8 1285.5 A 3.2 3.2 0 0 1 1136.2 1285.5 L 1143.8 1285.5 A 3.2 3.2 0 0 1 1150.2 1285.5 L 1157.8 1285.5 A 3.2 3.2 0 0 1 1164.2 1285.5 L 1231.0 1285.5 L 1231.0 938.4 L 1297.8 938.4 A 3.2 3.2 0 0 1 1304.2 938.4 L 1311.8 938.4 A 3.2 3.2 0 0 1 1318.2 938.4 L 1353.8 938.4 A 3.2 3.2 0 0 1 1360.2 938.4 L 1612.5 938.4 L 1612.5 928.2 L 1621.5 928.2 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 900.0 1022.9 L 900.0 1285.5 L 917.2 1285.5 A 3.2 3.2 0 0 1 923.6 1285.5 L 937.5 1285.5 A 3.2 3.2 0 0 1 943.9 1285.5 L 957.8 1285.5 A 3.2 3.2 0 0 1 964.2 1285.5 L 1101.8 1285.5 A 3.2 3.2 0 0 1 1108.2 1285.5 L 1115.8 1285.5 A 3.2 3.2 0 0 1 1122.2 1285.5 L 1129.8 1285.5 A 3.2 3.2 0 0 1 1136.2 1285.5 L 1143.8 1285.5 A 3.2 3.2 0 0 1 1150.2 1285.5 L 1157.8 1285.5 A 3.2 3.2 0 0 1 1164.2 1285.5 L 1231.0 1285.5 L 1231.0 938.4 L 1297.8 938.4 A 3.2 3.2 0 0 1 1304.2 938.4 L 1311.8 938.4 A 3.2 3.2 0 0 1 1318.2 938.4 L 1353.8 938.4 A 3.2 3.2 0 0 1 1360.2 938.4 L 1612.5 938.4 L 1612.5 928.2 L 1621.5 928.2 " fill="none" stroke="#1e66f5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 920.4 1022.9 L 920.4 1297.5 L 937.5 1297.5 A 3.2 3.2 0 0 1 943.9 1297.5 L 957.8 1297.5 A 3.2 3.2 0 0 1 964.2 1297.5 L 1101.8 1297.5 A 3.2 3.2 0 0 1 1108.2 1297.5 L 1115.8 1297.5 A 3.2 3.2 0 0 1 1122.2 1297.5 L 1129.8 1297.5 A 3.2 3.2 0 0 1 1136.2 1297.5 L 1143.8 1297.5 A 3.2 3.2 0 0 1 1150.2 1297.5 L 1157.8 1297.5 A 3.2 3.2 0 0 1 1164.2 1297.5 L 1245.0 1297.5 L 1245.0 999.4 L 1269.8 999.4 A 3.2 3.2 0 0 1 1276.2 999.4 L 1297.8 999.4 A 3.2 3.2 0 0 1 1304.2 999.4 L 1311.8 999.4 A 3.2 3.2 0 0 1 1318.2 999.4 L 1353.8 999.4 A 3.2 3.2 0 0 1 1360.2 999.4 L 1612.5 999.4 L 1612.5 989.2 L 1621.5 989.2 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 920.4 1022.9 L 920.4 1297.5 L 937.5 1297.5 A 3.2 3.2 0 0 1 943.9 1297.5 L 957.8 1297.5 A 3.2 3.2 0 0 1 964.2 1297.5 L 1101.8 1297.5 A 3.2 3.2 0 0 1 1108.2 1297.5 L 1115.8 1297.5 A 3.2 3.2 0 0 1 1122.2 1297.5 L 1129.8 1297.5 A 3.2 3.2 0 0 1 1136.2 1297.5 L 1143.8 1297.5 A 3.2 3.2 0 0 1 1150.2 1297.5 L 1157.8 1297.5 A 3.2 3.2 0 0 1 1164.2 1297.5 L 1245.0 1297.5 L 1245.0 999.4 L 1269.8 999.4 A 3.2 3.2 0 0 1 1276.2 999.4 L 1297.8 999.4 A 3.2 3.2 0 0 1 1304.2 999.4 L 1311.8 999.4 A 3.2 3.2 0 0 1 1318.2 999.4 L 1353.8 999.4 A 3.2 3.2 0 0 1 1360.2 999.4 L 1612.5 999.4 L 1612.5 989.2 L 1621.5 989.2 " fill="none" stroke="#8d6e63" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 940.7 1022.9 L 940.7 1309.5 L 957.8 1309.5 A 3.2 3.2 0 0 1 964.2 1309.5 L 1101.8 1309.5 A 3.2 3.2 0 0 1 1108.2 1309.5 L 1115.8 1309.5 A 3.2 3.2 0 0 1 1122.2 1309.5 L 1129.8 1309.5 A 3.2 3.2 0 0 1 1136.2 1309.5 L 1143.8 1309.5 A 3.2 3.2 0 0 1 1150.2 1309.5 L 1157.8 1309.5 A 3.2 3.2 0 0 1 1164.2 1309.5 L 1259.0 1309.5 L 1259.0 1019.7 L 1269.8 1019.7 A 3.2 3.2 0 0 1 1276.2 1019.7 L 1297.8 1019.7 A 3.2 3.2 0 0 1 1304.2 1019.7 L 1311.8 1019.7 A 3.2 3.2 0 0 1 1318.2 1019.7 L 1353.8 1019.7 A 3.2 3.2 0 0 1 1360.2 1019.7 L 1612.5 1019.7 L 1612.5 1009.5 L 1621.5 1009.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 940.7 1022.9 L 940.7 1309.5 L 957.8 1309.5 A 3.2 3.2 0 0 1 964.2 1309.5 L 1101.8 1309.5 A 3.2 3.2 0 0 1 1108.2 1309.5 L 1115.8 1309.5 A 3.2 3.2 0 0 1 1122.2 1309.5 L 1129.8 1309.5 A 3.2 3.2 0 0 1 1136.2 1309.5 L 1143.8 1309.5 A 3.2 3.2 0 0 1 1150.2 1309.5 L 1157.8 1309.5 A 3.2 3.2 0 0 1 1164.2 1309.5 L 1259.0 1309.5 L 1259.0 1019.7 L 1269.8 1019.7 A 3.2 3.2 0 0 1 1276.2 1019.7 L 1297.8 1019.7 A 3.2 3.2 0 0 1 1304.2 1019.7 L 1311.8 1019.7 A 3.2 3.2 0 0 1 1318.2 1019.7 L 1353.8 1019.7 A 3.2 3.2 0 0 1 1360.2 1019.7 L 1612.5 1019.7 L 1612.5 1009.5 L 1621.5 1009.5 " fill="none" stroke="#8e44ad" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 961.0 1022.9 L 961.0 1321.5 L 1101.8 1321.5 A 3.2 3.2 0 0 1 1108.2 1321.5 L 1115.8 1321.5 A 3.2 3.2 0 0 1 1122.2 1321.5 L 1129.8 1321.5 A 3.2 3.2 0 0 1 1136.2 1321.5 L 1143.8 1321.5 A 3.2 3.2 0 0 1 1150.2 1321.5 L 1157.8 1321.5 A 3.2 3.2 0 0 1 1164.2 1321.5 L 1273.0 1321.5 L 1273.0 979.0 L 1297.8 979.0 A 3.2 3.2 0 0 1 1304.2 979.0 L 1311.8 979.0 A 3.2 3.2 0 0 1 1318.2 979.0 L 1353.8 979.0 A 3.2 3.2 0 0 1 1360.2 979.0 L 1612.5 979.0 L 1612.5 968.9 L 1621.5 968.9 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 961.0 1022.9 L 961.0 1321.5 L 1101.8 1321.5 A 3.2 3.2 0 0 1 1108.2 1321.5 L 1115.8 1321.5 A 3.2 3.2 0 0 1 1122.2 1321.5 L 1129.8 1321.5 A 3.2 3.2 0 0 1 1136.2 1321.5 L 1143.8 1321.5 A 3.2 3.2 0 0 1 1150.2 1321.5 L 1157.8 1321.5 A 3.2 3.2 0 0 1 1164.2 1321.5 L 1273.0 1321.5 L 1273.0 979.0 L 1297.8 979.0 A 3.2 3.2 0 0 1 1304.2 979.0 L 1311.8 979.0 A 3.2 3.2 0 0 1 1318.2 979.0 L 1353.8 979.0 A 3.2 3.2 0 0 1 1360.2 979.0 L 1612.5 979.0 L 1612.5 968.9 L 1621.5 968.9 " fill="none" stroke="#fb8c00" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 616.0 368.0 L 616.0 554.0 L 642.8 554.0 A 3.2 3.2 0 0 1 649.2 554.0 L 676.5 554.0 L 676.5 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 616.0 368.0 L 616.0 554.0 L 642.8 554.0 A 3.2 3.2 0 0 1 649.2 554.0 L 676.5 554.0 L 676.5 860.3 " fill="none" stroke="#8e44ad" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 526.0 322.0 L 526.0 566.0 L 582.8 566.0 A 3.2 3.2 0 0 1 589.2 566.0 L 642.8 566.0 A 3.2 3.2 0 0 1 649.2 566.0 L 656.2 566.0 L 656.2 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 526.0 322.0 L 526.0 566.0 L 582.8 566.0 A 3.2 3.2 0 0 1 589.2 566.0 L 642.8 566.0 A 3.2 3.2 0 0 1 649.2 566.0 L 656.2 566.0 L 656.2 860.3 " fill="none" stroke="#1e66f5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 466.0 322.0 L 466.0 578.0 L 492.8 578.0 A 3.2 3.2 0 0 1 499.2 578.0 L 582.8 578.0 A 3.2 3.2 0 0 1 589.2 578.0 L 635.9 578.0 L 635.9 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 466.0 322.0 L 466.0 578.0 L 492.8 578.0 A 3.2 3.2 0 0 1 499.2 578.0 L 582.8 578.0 A 3.2 3.2 0 0 1 589.2 578.0 L 635.9 578.0 L 635.9 860.3 " fill="none" stroke="#2fb344" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 646.0 322.0 L 646.0 590.0 L 639.1 590.0 A 3.2 3.2 0 0 0 632.7 590.0 L 615.6 590.0 L 615.6 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 646.0 322.0 L 646.0 590.0 L 639.1 590.0 A 3.2 3.2 0 0 0 632.7 590.0 L 615.6 590.0 L 615.6 860.3 " fill="none" stroke="#fb8c00" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 586.0 322.0 L 586.0 602.0 L 595.2 602.0 L 595.2 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 586.0 322.0 L 586.0 602.0 L 595.2 602.0 L 595.2 860.3 " fill="none" stroke="#8d6e63" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 436.0 368.0 L 436.0 614.0 L 492.8 614.0 A 3.2 3.2 0 0 1 499.2 614.0 L 574.9 614.0 L 574.9 860.3 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 436.0 368.0 L 436.0 614.0 L 492.8 614.0 A 3.2 3.2 0 0 1 499.2 614.0 L 574.9 614.0 L 574.9 860.3 " fill="none" stroke="#00acc1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 676.5 1022.9 L 676.5 1333.5 L 1101.8 1333.5 A 3.2 3.2 0 0 1 1108.2 1333.5 L 1115.8 1333.5 A 3.2 3.2 0 0 1 1122.2 1333.5 L 1129.8 1333.5 A 3.2 3.2 0 0 1 1136.2 1333.5 L 1143.8 1333.5 A 3.2 3.2 0 0 1 1150.2 1333.5 L 1157.8 1333.5 A 3.2 3.2 0 0 1 1164.2 1333.5 L 1287.0 1333.5 L 1287.0 1161.9 L 1297.8 1161.9 A 3.2 3.2 0 0 1 1304.2 1161.9 L 1311.8 1161.9 A 3.2 3.2 0 0 1 1318.2 1161.9 L 1325.8 1161.9 A 3.2 3.2 0 0 1 1332.2 1161.9 L 1339.8 1161.9 A 3.2 3.2 0 0 1 1346.2 1161.9 L 1353.8 1161.9 A 3.2 3.2 0 0 1 1360.2 1161.9 L 1612.5 1161.9 L 1612.5 1151.8 L 1621.5 1151.8 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 676.5 1022.9 L 676.5 1333.5 L 1101.8 1333.5 A 3.2 3.2 0 0 1 1108.2 1333.5 L 1115.8 1333.5 A 3.2 3.2 0 0 1 1122.2 1333.5 L 1129.8 1333.5 A 3.2 3.2 0 0 1 1136.2 1333.5 L 1143.8 1333.5 A 3.2 3.2 0 0 1 1150.2 1333.5 L 1157.8 1333.5 A 3.2 3.2 0 0 1 1164.2 1333.5 L 1287.0 1333.5 L 1287.0 1161.9 L 1297.8 1161.9 A 3.2 3.2 0 0 1 1304.2 1161.9 L 1311.8 1161.9 A 3.2 3.2 0 0 1 1318.2 1161.9 L 1325.8 1161.9 A 3.2 3.2 0 0 1 1332.2 1161.9 L 1339.8 1161.9 A 3.2 3.2 0 0 1 1346.2 1161.9 L 1353.8 1161.9 A 3.2 3.2 0 0 1 1360.2 1161.9 L 1612.5 1161.9 L 1612.5 1151.8 L 1621.5 1151.8 " fill="none" stroke="#8e44ad" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 656.2 1022.9 L 656.2 1345.5 L 1101.8 1345.5 A 3.2 3.2 0 0 1 1108.2 1345.5 L 1115.8 1345.5 A 3.2 3.2 0 0 1 1122.2 1345.5 L 1129.8 1345.5 A 3.2 3.2 0 0 1 1136.2 1345.5 L 1143.8 1345.5 A 3.2 3.2 0 0 1 1150.2 1345.5 L 1157.8 1345.5 A 3.2 3.2 0 0 1 1164.2 1345.5 L 1301.0 1345.5 L 1301.0 928.2 L 1311.8 928.2 A 3.2 3.2 0 0 1 1318.2 928.2 L 1353.8 928.2 A 3.2 3.2 0 0 1 1360.2 928.2 L 1458.9 928.2 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 656.2 1022.9 L 656.2 1345.5 L 1101.8 1345.5 A 3.2 3.2 0 0 1 1108.2 1345.5 L 1115.8 1345.5 A 3.2 3.2 0 0 1 1122.2 1345.5 L 1129.8 1345.5 A 3.2 3.2 0 0 1 1136.2 1345.5 L 1143.8 1345.5 A 3.2 3.2 0 0 1 1150.2 1345.5 L 1157.8 1345.5 A 3.2 3.2 0 0 1 1164.2 1345.5 L 1301.0 1345.5 L 1301.0 928.2 L 1311.8 928.2 A 3.2 3.2 0 0 1 1318.2 928.2 L 1353.8 928.2 A 3.2 3.2 0 0 1 1360.2 928.2 L 1458.9 928.2 " fill="none" stroke="#1e66f5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 635.9 1022.9 L 635.9 1357.5 L 1101.8 1357.5 A 3.2 3.2 0 0 1 1108.2 1357.5 L 1115.8 1357.5 A 3.2 3.2 0 0 1 1122.2 1357.5 L 1129.8 1357.5 A 3.2 3.2 0 0 1 1136.2 1357.5 L 1143.8 1357.5 A 3.2 3.2 0 0 1 1150.2 1357.5 L 1157.8 1357.5 A 3.2 3.2 0 0 1 1164.2 1357.5 L 1315.0 1357.5 L 1315.0 897.8 L 1353.8 897.8 A 3.2 3.2 0 0 1 1360.2 897.8 L 1612.5 897.8 L 1612.5 887.6 L 1621.5 887.6 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 635.9 1022.9 L 635.9 1357.5 L 1101.8 1357.5 A 3.2 3.2 0 0 1 1108.2 1357.5 L 1115.8 1357.5 A 3.2 3.2 0 0 1 1122.2 1357.5 L 1129.8 1357.5 A 3.2 3.2 0 0 1 1136.2 1357.5 L 1143.8 1357.5 A 3.2 3.2 0 0 1 1150.2 1357.5 L 1157.8 1357.5 A 3.2 3.2 0 0 1 1164.2 1357.5 L 1315.0 1357.5 L 1315.0 897.8 L 1353.8 897.8 A 3.2 3.2 0 0 1 1360.2 897.8 L 1612.5 897.8 L 1612.5 887.6 L 1621.5 887.6 " fill="none" stroke="#2fb344" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 615.6 1022.9 L 615.6 1369.5 L 1101.8 1369.5 A 3.2 3.2 0 0 1 1108.2 1369.5 L 1115.8 1369.5 A 3.2 3.2 0 0 1 1122.2 1369.5 L 1129.8 1369.5 A 3.2 3.2 0 0 1 1136.2 1369.5 L 1143.8 1369.5 A 3.2 3.2 0 0 1 1150.2 1369.5 L 1157.8 1369.5 A 3.2 3.2 0 0 1 1164.2 1369.5 L 1329.0 1369.5 L 1329.0 1080.6 L 1353.8 1080.6 A 3.2 3.2 0 0 1 1360.2 1080.6 L 1612.5 1080.6 L 1612.5 1070.5 L 1621.5 1070.5 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 615.6 1022.9 L 615.6 1369.5 L 1101.8 1369.5 A 3.2 3.2 0 0 1 1108.2 1369.5 L 1115.8 1369.5 A 3.2 3.2 0 0 1 1122.2 1369.5 L 1129.8 1369.5 A 3.2 3.2 0 0 1 1136.2 1369.5 L 1143.8 1369.5 A 3.2 3.2 0 0 1 1150.2 1369.5 L 1157.8 1369.5 A 3.2 3.2 0 0 1 1164.2 1369.5 L 1329.0 1369.5 L 1329.0 1080.6 L 1353.8 1080.6 A 3.2 3.2 0 0 1 1360.2 1080.6 L 1612.5 1080.6 L 1612.5 1070.5 L 1621.5 1070.5 " fill="none" stroke="#fb8c00" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 595.2 1022.9 L 595.2 1381.5 L 1101.8 1381.5 A 3.2 3.2 0 0 1 1108.2 1381.5 L 1115.8 1381.5 A 3.2 3.2 0 0 1 1122.2 1381.5 L 1129.8 1381.5 A 3.2 3.2 0 0 1 1136.2 1381.5 L 1143.8 1381.5 A 3.2 3.2 0 0 1 1150.2 1381.5 L 1157.8 1381.5 A 3.2 3.2 0 0 1 1164.2 1381.5 L 1343.0 1381.5 L 1343.0 1141.6 L 1353.8 1141.6 A 3.2 3.2 0 0 1 1360.2 1141.6 L 1612.5 1141.6 L 1612.5 1131.4 L 1621.5 1131.4 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 595.2 1022.9 L 595.2 1381.5 L 1101.8 1381.5 A 3.2 3.2 0 0 1 1108.2 1381.5 L 1115.8 1381.5 A 3.2 3.2 0 0 1 1122.2 1381.5 L 1129.8 1381.5 A 3.2 3.2 0 0 1 1136.2 1381.5 L 1143.8 1381.5 A 3.2 3.2 0 0 1 1150.2 1381.5 L 1157.8 1381.5 A 3.2 3.2 0 0 1 1164.2 1381.5 L 1343.0 1381.5 L 1343.0 1141.6 L 1353.8 1141.6 A 3.2 3.2 0 0 1 1360.2 1141.6 L 1612.5 1141.6 L 1612.5 1131.4 L 1621.5 1131.4 " fill="none" stroke="#8d6e63" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 574.9 1022.9 L 574.9 1393.5 L 1101.8 1393.5 A 3.2 3.2 0 0 1 1108.2 1393.5 L 1115.8 1393.5 A 3.2 3.2 0 0 1 1122.2 1393.5 L 1129.8 1393.5 A 3.2 3.2 0 0 1 1136.2 1393.5 L 1143.8 1393.5 A 3.2 3.2 0 0 1 1150.2 1393.5 L 1157.8 1393.5 A 3.2 3.2 0 0 1 1164.2 1393.5 L 1357.0 1393.5 L 1357.0 765.7 L 1458.9 765.7 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 574.9 1022.9 L 574.9 1393.5 L 1101.8 1393.5 A 3.2 3.2 0 0 1 1108.2 1393.5 L 1115.8 1393.5 A 3.2 3.2 0 0 1 1122.2 1393.5 L 1129.8 1393.5 A 3.2 3.2 0 0 1 1136.2 1393.5 L 1143.8 1393.5 A 3.2 3.2 0 0 1 1150.2 1393.5 L 1157.8 1393.5 A 3.2 3.2 0 0 1 1164.2 1393.5 L 1357.0 1393.5 L 1357.0 765.7 L 1458.9 765.7 " fill="none" stroke="#00acc1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 496.0 368.0 L 496.0 778.0 " fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="3.9000000000000004" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 496.0 368.0 L 496.0 778.0 " fill="none" stroke="#212121" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="406.0" cy="322.0" r="8.5" fill="#c9c2a8" stroke="#7a5d10" stroke-width="1"/>
+<text x="406.0" y="322.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">5</text>
+<circle cx="436.0" cy="368.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="436.0" y="368.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">9</text>
+<circle cx="466.0" cy="322.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="466.0" y="322.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">4</text>
+<circle cx="496.0" cy="368.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="496.0" y="368.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">8</text>
+<circle cx="526.0" cy="322.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="526.0" y="322.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">3</text>
+<circle cx="556.0" cy="368.0" r="8.5" fill="#c9c2a8" stroke="#7a5d10" stroke-width="1"/>
+<text x="556.0" y="368.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">7</text>
+<circle cx="586.0" cy="322.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="586.0" y="322.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">2</text>
+<circle cx="616.0" cy="368.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="616.0" y="368.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">6</text>
+<circle cx="646.0" cy="322.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="646.0" y="322.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">1</text>
+<circle cx="800.0" cy="322.0" r="8.5" fill="#c9c2a8" stroke="#7a5d10" stroke-width="1"/>
+<text x="800.0" y="322.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">5</text>
+<circle cx="838.0" cy="368.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="838.0" y="368.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">9</text>
+<circle cx="876.0" cy="322.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="876.0" y="322.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">4</text>
+<circle cx="914.0" cy="368.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="914.0" y="368.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">8</text>
+<circle cx="952.0" cy="322.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="952.0" y="322.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">3</text>
+<circle cx="990.0" cy="368.0" r="8.5" fill="#c9c2a8" stroke="#7a5d10" stroke-width="1"/>
+<text x="990.0" y="368.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#7a7a7a" text-anchor="middle" dominant-baseline="central">7</text>
+<circle cx="1028.0" cy="322.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1028.0" y="322.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">2</text>
+<circle cx="1066.0" cy="368.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1066.0" y="368.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">6</text>
+<circle cx="1104.0" cy="322.0" r="8.5" fill="#e0b84a" stroke="#7a5d10" stroke-width="1"/>
+<text x="1104.0" y="322.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="middle" dominant-baseline="central">1</text>
+<path d="M 676.5 921.3 L 676.5 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(676.5 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<path d="M 656.2 921.3 L 656.2 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(656.2 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<path d="M 635.9 921.3 L 635.9 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(635.9 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<path d="M 615.6 921.3 L 615.6 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(615.6 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<path d="M 595.2 921.3 L 595.2 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(595.2 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<path d="M 574.9 921.3 L 574.9 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(574.9 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<path d="M 859.4 921.3 L 859.4 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(859.4 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<path d="M 879.7 921.3 L 879.7 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(879.7 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<path d="M 900.0 921.3 L 900.0 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(900.0 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<path d="M 920.4 921.3 L 920.4 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(920.4 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<path d="M 940.7 921.3 L 940.7 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(940.7 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<path d="M 961.0 921.3 L 961.0 982.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(961.0 951.8) rotate(90)"><rect x="-13" y="-4.5" width="26" height="9" rx="2.5" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-8" y="-4.5" width="2.4" height="9" fill="#8d6e63"/><rect x="-4" y="-4.5" width="2.4" height="9" fill="#212121"/><rect x="0" y="-4.5" width="2.4" height="9" fill="#d32f2f"/></g>
+<text x="552.9" y="951.8" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="end" dominant-baseline="central">Port 2: 6 x 1 kOhm</text>
+<text x="983.0" y="951.8" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1: 6 x 1 kOhm</text>
+<path d="M 757.8 982.2 L 757.8 951.8" stroke="#9e9e9e" stroke-width="1.6"/>
+<path d="M 818.8 982.2 L 818.8 951.8" stroke="#9e9e9e" stroke-width="1.6"/>
+<circle cx="788.3" cy="951.8" r="23" fill="#263238" stroke="#000" stroke-width="1.5"/>
+<circle cx="788.3" cy="951.8" r="5" fill="#455a64" stroke="#000"/>
+<text x="788.3" y="964.8" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">BZ1</text>
+<text x="750.8" y="971.2" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="end" dominant-baseline="central">+</text>
+<text x="825.8" y="971.2" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="start" dominant-baseline="central">-</text>
+<path d="M 757.8 1002.6 L 818.8 1002.6" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(788.3 1002.6)"><rect x="-12" y="-4" width="24" height="8" rx="2" fill="#37474f" stroke="#000"/><rect x="-9" y="-4" width="3" height="8" fill="#cfd8dc"/></g>
+<text x="788.3" y="991.6" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="middle" dominant-baseline="central">D2</text>
+<path d="M 769.1 1010.9 L 827.8 1010.9 A 29.3 21 0 0 1 769.1 1010.9 Z" fill="#1c1c1c" stroke="#000" stroke-width="1.2"/>
+<path d="M 769.1 1010.9 L 827.8 1010.9" stroke="#ffd54f" stroke-width="3.2" stroke-linecap="round"/>
+<text x="764.1" y="1010.9" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="end" dominant-baseline="central">flach</text>
+<text x="778.1" y="1023.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">E</text>
+<text x="798.4" y="1023.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">B</text>
+<text x="818.8" y="1023.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">C</text>
+<text x="832.8" y="1022.9" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Q1</text>
+<path d="M 757.8 1063.5 L 757.8 1111.5" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(757.8 1087.5) rotate(90)"><rect x="-11" y="-4" width="22" height="8" rx="2" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-7" y="-4" width="2.4" height="8" fill="#f2c200"/><rect x="-3.5" y="-4" width="2.4" height="8" fill="#8e44ad"/><rect x="0" y="-4" width="2.4" height="8" fill="#212121"/><rect x="5" y="-4" width="2.4" height="8" fill="#c9a227"/></g>
+<text x="748.8" y="1087.5" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="end" dominant-baseline="central">47 Ohm</text>
+<path d="M 798.4 1043.2 L 839.1 1043.2" stroke="#9e9e9e" stroke-width="1.6"/>
+<g transform="translate(818.8 1043.2)"><rect x="-11" y="-4" width="22" height="8" rx="2" fill="#e3d3a3" stroke="#7a6a3a"/><rect x="-6" y="-4" width="2.4" height="8" fill="#8d6e63"/><rect x="-2" y="-4" width="2.4" height="8" fill="#212121"/><rect x="2" y="-4" width="2.4" height="8" fill="#d32f2f"/></g>
+<circle cx="142.9" cy="811.0" r="7.2" fill="#00796b" stroke="#fff" stroke-width="1"/>
+<text x="142.9" y="811.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">1</text>
+<circle cx="1458.9" cy="1070.5" r="7.2" fill="#00796b" stroke="#fff" stroke-width="1"/>
+<text x="1458.9" y="1070.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">1</text>
+<circle cx="142.9" cy="831.3" r="7.2" fill="#9e7d00" stroke="#fff" stroke-width="1"/>
+<text x="142.9" y="831.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">2</text>
+<circle cx="1458.9" cy="1029.8" r="7.2" fill="#9e7d00" stroke="#fff" stroke-width="1"/>
+<text x="1458.9" y="1030.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">2</text>
+<circle cx="142.9" cy="871.9" r="7.2" fill="#757575" stroke="#fff" stroke-width="1"/>
+<text x="142.9" y="872.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">3</text>
+<circle cx="1458.9" cy="1009.5" r="7.2" fill="#757575" stroke="#fff" stroke-width="1"/>
+<text x="1458.9" y="1009.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">3</text>
+<circle cx="142.9" cy="892.2" r="7.2" fill="#303f9f" stroke="#fff" stroke-width="1"/>
+<text x="142.9" y="892.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">4</text>
+<circle cx="1458.9" cy="1050.2" r="7.2" fill="#303f9f" stroke="#fff" stroke-width="1"/>
+<text x="1458.9" y="1050.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">4</text>
+<circle cx="142.9" cy="973.5" r="7.2" fill="#827717" stroke="#fff" stroke-width="1"/>
+<text x="142.9" y="973.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">5</text>
+<circle cx="1458.9" cy="989.2" r="7.2" fill="#827717" stroke="#fff" stroke-width="1"/>
+<text x="1458.9" y="989.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">5</text>
+<circle cx="142.9" cy="1176.7" r="7.2" fill="#ff7043" stroke="#fff" stroke-width="1"/>
+<text x="142.9" y="1177.1" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">6</text>
+<circle cx="453.0" cy="1043.2" r="7.2" fill="#ff7043" stroke="#fff" stroke-width="1"/>
+<text x="453.0" y="1043.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">6</text>
+<circle cx="285.1" cy="1136.1" r="7.2" fill="#43a047" stroke="#fff" stroke-width="1"/>
+<text x="285.1" y="1136.5" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">7</text>
+<circle cx="514.0" cy="1201.5" r="7.2" fill="#43a047" stroke="#fff" stroke-width="1"/>
+<text x="514.0" y="1201.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">7</text>
+<circle cx="285.1" cy="1115.8" r="7.2" fill="#9aa7ae" stroke="#fff" stroke-width="1"/>
+<text x="285.1" y="1116.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">8</text>
+<circle cx="493.6" cy="1201.5" r="7.2" fill="#9aa7ae" stroke="#fff" stroke-width="1"/>
+<text x="493.6" y="1201.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">8</text>
+<circle cx="285.1" cy="1156.4" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="285.1" y="1156.8" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">9</text>
+<circle cx="453.0" cy="1131.5" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="453.0" y="1131.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">9</text>
+<circle cx="473.3" cy="1201.5" r="7.2" fill="#d32f2f" stroke="#fff" stroke-width="1"/>
+<text x="473.3" y="1201.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">10</text>
+<circle cx="473.3" cy="1111.5" r="7.2" fill="#d32f2f" stroke="#fff" stroke-width="1"/>
+<text x="473.3" y="1111.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">10</text>
+<circle cx="534.3" cy="1201.5" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="534.3" y="1201.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">11</text>
+<circle cx="534.3" cy="1131.5" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="534.3" y="1131.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">11</text>
+<circle cx="717.2" cy="778.0" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="717.2" y="778.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">12</text>
+<circle cx="717.2" cy="1131.5" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="717.2" y="1131.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">12</text>
+<circle cx="1458.9" cy="1151.8" r="7.2" fill="#d32f2f" stroke="#fff" stroke-width="1"/>
+<text x="1458.9" y="1152.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">13</text>
+<circle cx="1001.6" cy="1111.5" r="7.2" fill="#d32f2f" stroke="#fff" stroke-width="1"/>
+<text x="1001.6" y="1111.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">13</text>
+<circle cx="1458.9" cy="1131.4" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="1458.9" y="1131.8" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">14</text>
+<circle cx="818.8" cy="1131.5" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="818.8" y="1131.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">14</text>
+<circle cx="778.1" cy="1043.2" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="778.1" y="1043.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">15</text>
+<circle cx="778.1" cy="1131.5" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="778.1" y="1131.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">15</text>
+<circle cx="1458.9" cy="786.0" r="7.2" fill="#ec407a" stroke="#fff" stroke-width="1"/>
+<text x="1458.9" y="786.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">16</text>
+<circle cx="839.1" cy="1063.5" r="7.2" fill="#ec407a" stroke="#fff" stroke-width="1"/>
+<text x="839.1" y="1063.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">16</text>
+<circle cx="914.0" cy="404.0" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="914.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">17</text>
+<circle cx="757.8" cy="778.0" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="757.8" y="778.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">17</text>
+<circle cx="838.0" cy="404.0" r="7.2" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="838.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">18</text>
+<circle cx="859.4" cy="860.3" r="7.2" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="859.4" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">18</text>
+<circle cx="876.0" cy="404.0" r="7.2" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="876.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">19</text>
+<circle cx="879.7" cy="860.3" r="7.2" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="879.7" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">19</text>
+<circle cx="952.0" cy="404.0" r="7.2" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="952.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">20</text>
+<circle cx="900.0" cy="860.3" r="7.2" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="900.0" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">20</text>
+<circle cx="1028.0" cy="404.0" r="7.2" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="1028.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">21</text>
+<circle cx="920.4" cy="860.3" r="7.2" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="920.4" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">21</text>
+<circle cx="1066.0" cy="404.0" r="7.2" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="1066.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">22</text>
+<circle cx="940.7" cy="860.3" r="7.2" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="940.7" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">22</text>
+<circle cx="1104.0" cy="404.0" r="7.2" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="1104.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">23</text>
+<circle cx="961.0" cy="860.3" r="7.2" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="961.0" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">23</text>
+<circle cx="859.4" cy="1022.9" r="7.2" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="859.4" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">24</text>
+<circle cx="1621.5" cy="907.9" r="7.2" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="1621.5" y="908.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">24</text>
+<circle cx="879.7" cy="1022.9" r="7.2" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="879.7" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">25</text>
+<circle cx="1621.5" cy="948.6" r="7.2" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="1621.5" y="949.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">25</text>
+<circle cx="900.0" cy="1022.9" r="7.2" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="900.0" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">26</text>
+<circle cx="1621.5" cy="928.2" r="7.2" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="1621.5" y="928.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">26</text>
+<circle cx="920.4" cy="1022.9" r="7.2" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="920.4" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">27</text>
+<circle cx="1621.5" cy="989.2" r="7.2" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="1621.5" y="989.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">27</text>
+<circle cx="940.7" cy="1022.9" r="7.2" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="940.7" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">28</text>
+<circle cx="1621.5" cy="1009.5" r="7.2" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="1621.5" y="1009.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">28</text>
+<circle cx="961.0" cy="1022.9" r="7.2" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="961.0" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">29</text>
+<circle cx="1621.5" cy="968.9" r="7.2" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="1621.5" y="969.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">29</text>
+<circle cx="616.0" cy="404.0" r="7.2" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="616.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">30</text>
+<circle cx="676.5" cy="860.3" r="7.2" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="676.5" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">30</text>
+<circle cx="526.0" cy="404.0" r="7.2" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="526.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">31</text>
+<circle cx="656.2" cy="860.3" r="7.2" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="656.2" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">31</text>
+<circle cx="466.0" cy="404.0" r="7.2" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="466.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">32</text>
+<circle cx="635.9" cy="860.3" r="7.2" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="635.9" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">32</text>
+<circle cx="646.0" cy="404.0" r="7.2" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="646.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">33</text>
+<circle cx="615.6" cy="860.3" r="7.2" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="615.6" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">33</text>
+<circle cx="586.0" cy="404.0" r="7.2" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="586.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">34</text>
+<circle cx="595.2" cy="860.3" r="7.2" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="595.2" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">34</text>
+<circle cx="436.0" cy="404.0" r="7.2" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="436.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">35</text>
+<circle cx="574.9" cy="860.3" r="7.2" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="574.9" y="860.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">35</text>
+<circle cx="676.5" cy="1022.9" r="7.2" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="676.5" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">36</text>
+<circle cx="1621.5" cy="1151.8" r="7.2" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="1621.5" y="1152.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">36</text>
+<circle cx="656.2" cy="1022.9" r="7.2" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="656.2" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">37</text>
+<circle cx="1458.9" cy="928.2" r="7.2" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="1458.9" y="928.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">37</text>
+<circle cx="635.9" cy="1022.9" r="7.2" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="635.9" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">38</text>
+<circle cx="1621.5" cy="887.6" r="7.2" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="1621.5" y="888.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">38</text>
+<circle cx="615.6" cy="1022.9" r="7.2" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="615.6" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">39</text>
+<circle cx="1621.5" cy="1070.5" r="7.2" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="1621.5" y="1070.9" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">39</text>
+<circle cx="595.2" cy="1022.9" r="7.2" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="595.2" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">40</text>
+<circle cx="1621.5" cy="1131.4" r="7.2" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="1621.5" y="1131.8" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">40</text>
+<circle cx="574.9" cy="1022.9" r="7.2" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="574.9" y="1023.3" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">41</text>
+<circle cx="1458.9" cy="765.7" r="7.2" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="1458.9" y="766.1" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">41</text>
+<circle cx="496.0" cy="404.0" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="496.0" y="404.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">42</text>
+<circle cx="496.0" cy="778.0" r="7.2" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="496.0" y="778.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">42</text>
+<text x="40.0" y="1664.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#1c1c1c" text-anchor="start" dominant-baseline="central">Kabelliste</text>
+<circle cx="48" cy="1690.0" r="7.5" fill="#00796b" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1690.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">1</text>
+<text x="64.0" y="1690.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">MISO</text>
+<text x="240.0" y="1690.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Pico GP16 (Pin 21)</text>
+<text x="460.0" y="1690.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 42</text>
+<circle cx="48" cy="1709.0" r="7.5" fill="#9e7d00" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1709.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">2</text>
+<text x="64.0" y="1709.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">CSn</text>
+<text x="240.0" y="1709.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Pico GP17 (Pin 22)</text>
+<text x="460.0" y="1709.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 56</text>
+<circle cx="48" cy="1728.0" r="7.5" fill="#757575" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1728.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">3</text>
+<text x="64.0" y="1728.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">SCK</text>
+<text x="240.0" y="1728.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Pico GP18 (Pin 24)</text>
+<text x="460.0" y="1728.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 54</text>
+<circle cx="48" cy="1747.0" r="7.5" fill="#303f9f" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1747.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">4</text>
+<text x="64.0" y="1747.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">MOSI</text>
+<text x="240.0" y="1747.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Pico GP19 (Pin 25)</text>
+<text x="460.0" y="1747.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 41</text>
+<circle cx="48" cy="1766.0" r="7.5" fill="#827717" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1766.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">5</text>
+<text x="64.0" y="1766.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">IRQn</text>
+<text x="240.0" y="1766.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Pico GP22 (Pin 29)</text>
+<text x="460.0" y="1766.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 51</text>
+<circle cx="48" cy="1785.0" r="7.5" fill="#ff7043" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1785.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">6</text>
+<text x="64.0" y="1785.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">VSYS</text>
+<text x="240.0" y="1785.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Pico VSYS (Pin 39)</text>
+<text x="460.0" y="1785.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 30, Reihe i (Diode D1)</text>
+<circle cx="48" cy="1804.0" r="7.5" fill="#43a047" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1804.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">7</text>
+<text x="64.0" y="1804.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">USB D+</text>
+<text x="240.0" y="1804.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Pico GP2 (Pin 4)</text>
+<text x="460.0" y="1804.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  USB-A-Platine D+</text>
+<circle cx="48" cy="1823.0" r="7.5" fill="#9aa7ae" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1823.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">8</text>
+<text x="64.0" y="1823.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">USB D-</text>
+<text x="240.0" y="1823.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Pico GP3 (Pin 5)</text>
+<text x="460.0" y="1823.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  USB-A-Platine D-</text>
+<circle cx="48" cy="1842.0" r="7.5" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1842.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">9</text>
+<text x="64.0" y="1842.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">GND</text>
+<text x="240.0" y="1842.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Pico GND (Pin 3)</text>
+<text x="460.0" y="1842.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Schiene vorn GND, Spalte 30</text>
+<circle cx="48" cy="1861.0" r="7.5" fill="#d32f2f" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1861.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">10</text>
+<text x="64.0" y="1861.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">+5V</text>
+<text x="240.0" y="1861.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">USB-A-Platine 5V</text>
+<text x="460.0" y="1861.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Schiene vorn +5V, Spalte 29</text>
+<circle cx="48" cy="1880.0" r="7.5" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1880.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">11</text>
+<text x="64.0" y="1880.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">GND</text>
+<text x="240.0" y="1880.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">USB-A-Platine GND</text>
+<text x="460.0" y="1880.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Schiene vorn GND, Spalte 26</text>
+<circle cx="48" cy="1899.0" r="7.5" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1899.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">12</text>
+<text x="64.0" y="1899.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">GND</text>
+<text x="240.0" y="1899.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Schiene hinten GND</text>
+<text x="460.0" y="1899.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Schiene vorn GND</text>
+<circle cx="48" cy="1918.0" r="7.5" fill="#d32f2f" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1918.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">13</text>
+<text x="64.0" y="1918.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">+5V</text>
+<text x="240.0" y="1918.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Nano 5V (innere Reihe, vorn)</text>
+<text x="460.0" y="1918.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Schiene vorn +5V, Spalte 3</text>
+<circle cx="48" cy="1937.0" r="7.5" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1937.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">14</text>
+<text x="64.0" y="1937.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">GND</text>
+<text x="240.0" y="1937.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Nano GND (innere Reihe, vorn)</text>
+<text x="460.0" y="1937.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Schiene vorn GND, Spalte 12</text>
+<circle cx="48" cy="1956.0" r="7.5" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1956.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">15</text>
+<text x="64.0" y="1956.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">GND</text>
+<text x="240.0" y="1956.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Q1 Emitter (Spalte 14, Reihe i)</text>
+<text x="460.0" y="1956.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Schiene vorn GND</text>
+<circle cx="48" cy="1975.0" r="7.5" fill="#ec407a" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1975.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">16</text>
+<text x="64.0" y="1975.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Summer-Signal</text>
+<text x="240.0" y="1975.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Nano 53 (innere Reihe, 2. von hinten)</text>
+<text x="460.0" y="1975.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 11, Reihe j (1 kOhm zur Basis Q1)</text>
+<circle cx="48" cy="1994.0" r="7.5" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="1994.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">17</text>
+<text x="64.0" y="1994.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">GND</text>
+<text x="240.0" y="1994.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 1 Pin 8</text>
+<text x="460.0" y="1994.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Schiene hinten GND, Spalte 15</text>
+<circle cx="48" cy="2013.0" r="7.5" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="2013.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">18</text>
+<text x="64.0" y="2013.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 9 (zum 1-kOhm-Widerstand)</text>
+<text x="240.0" y="2013.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 1 Pin 9</text>
+<text x="460.0" y="2013.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 10, Reihe b</text>
+<circle cx="48" cy="2032.0" r="7.5" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="2032.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">19</text>
+<text x="64.0" y="2032.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 4 (zum 1-kOhm-Widerstand)</text>
+<text x="240.0" y="2032.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 1 Pin 4</text>
+<text x="460.0" y="2032.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 9, Reihe b</text>
+<circle cx="48" cy="2051.0" r="7.5" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="2051.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">20</text>
+<text x="64.0" y="2051.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 3 (zum 1-kOhm-Widerstand)</text>
+<text x="240.0" y="2051.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 1 Pin 3</text>
+<text x="460.0" y="2051.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 8, Reihe b</text>
+<circle cx="48" cy="2070.0" r="7.5" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="48.0" y="2070.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">21</text>
+<text x="64.0" y="2070.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 2 (zum 1-kOhm-Widerstand)</text>
+<text x="240.0" y="2070.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 1 Pin 2</text>
+<text x="460.0" y="2070.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 7, Reihe b</text>
+<circle cx="808" cy="1690.0" r="7.5" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1690.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">22</text>
+<text x="824.0" y="1690.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 6 (zum 1-kOhm-Widerstand)</text>
+<text x="1000.0" y="1690.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 1 Pin 6</text>
+<text x="1220.0" y="1690.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 6, Reihe b</text>
+<circle cx="808" cy="1709.0" r="7.5" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1709.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">23</text>
+<text x="824.0" y="1709.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 1 (zum 1-kOhm-Widerstand)</text>
+<text x="1000.0" y="1709.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 1 Pin 1</text>
+<text x="1220.0" y="1709.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 5, Reihe b</text>
+<circle cx="808" cy="1728.0" r="7.5" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1728.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">24</text>
+<text x="824.0" y="1728.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 9 (nach dem Widerstand)</text>
+<text x="1000.0" y="1728.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 10, Reihe h</text>
+<text x="1220.0" y="1728.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 30</text>
+<circle cx="808" cy="1747.0" r="7.5" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1747.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">25</text>
+<text x="824.0" y="1747.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 4 (nach dem Widerstand)</text>
+<text x="1000.0" y="1747.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 9, Reihe h</text>
+<text x="1220.0" y="1747.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 26</text>
+<circle cx="808" cy="1766.0" r="7.5" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1766.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">26</text>
+<text x="824.0" y="1766.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 3 (nach dem Widerstand)</text>
+<text x="1000.0" y="1766.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 8, Reihe h</text>
+<text x="1220.0" y="1766.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 29</text>
+<circle cx="808" cy="1785.0" r="7.5" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1785.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">27</text>
+<text x="824.0" y="1785.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 2 (nach dem Widerstand)</text>
+<text x="1000.0" y="1785.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 7, Reihe h</text>
+<text x="1220.0" y="1785.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 28</text>
+<circle cx="808" cy="1804.0" r="7.5" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1804.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">28</text>
+<text x="824.0" y="1804.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 6 (nach dem Widerstand)</text>
+<text x="1000.0" y="1804.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 6, Reihe h</text>
+<text x="1220.0" y="1804.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 27</text>
+<circle cx="808" cy="1823.0" r="7.5" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1823.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">29</text>
+<text x="824.0" y="1823.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 1 Pin 1 (nach dem Widerstand)</text>
+<text x="1000.0" y="1823.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 5, Reihe h</text>
+<text x="1220.0" y="1823.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 25</text>
+<circle cx="808" cy="1842.0" r="7.5" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1842.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">30</text>
+<text x="824.0" y="1842.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 6 (zum 1-kOhm-Widerstand)</text>
+<text x="1000.0" y="1842.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 2 Pin 6</text>
+<text x="1220.0" y="1842.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 19, Reihe b</text>
+<circle cx="808" cy="1861.0" r="7.5" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1861.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">31</text>
+<text x="824.0" y="1861.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 3 (zum 1-kOhm-Widerstand)</text>
+<text x="1000.0" y="1861.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 2 Pin 3</text>
+<text x="1220.0" y="1861.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 20, Reihe b</text>
+<circle cx="808" cy="1880.0" r="7.5" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1880.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">32</text>
+<text x="824.0" y="1880.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 4 (zum 1-kOhm-Widerstand)</text>
+<text x="1000.0" y="1880.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 2 Pin 4</text>
+<text x="1220.0" y="1880.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 21, Reihe b</text>
+<circle cx="808" cy="1899.0" r="7.5" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1899.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">33</text>
+<text x="824.0" y="1899.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 1 (zum 1-kOhm-Widerstand)</text>
+<text x="1000.0" y="1899.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 2 Pin 1</text>
+<text x="1220.0" y="1899.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 22, Reihe b</text>
+<circle cx="808" cy="1918.0" r="7.5" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1918.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">34</text>
+<text x="824.0" y="1918.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 2 (zum 1-kOhm-Widerstand)</text>
+<text x="1000.0" y="1918.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 2 Pin 2</text>
+<text x="1220.0" y="1918.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 23, Reihe b</text>
+<circle cx="808" cy="1937.0" r="7.5" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1937.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">35</text>
+<text x="824.0" y="1937.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 9 (zum 1-kOhm-Widerstand)</text>
+<text x="1000.0" y="1937.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 2 Pin 9</text>
+<text x="1220.0" y="1937.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Steckbrett Spalte 24, Reihe b</text>
+<circle cx="808" cy="1956.0" r="7.5" fill="#8e44ad" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1956.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">36</text>
+<text x="824.0" y="1956.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 6 (nach dem Widerstand)</text>
+<text x="1000.0" y="1956.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 19, Reihe h</text>
+<text x="1220.0" y="1956.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 73</text>
+<circle cx="808" cy="1975.0" r="7.5" fill="#1e66f5" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1975.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">37</text>
+<text x="824.0" y="1975.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 3 (nach dem Widerstand)</text>
+<text x="1000.0" y="1975.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 20, Reihe h</text>
+<text x="1220.0" y="1975.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 49</text>
+<circle cx="808" cy="1994.0" r="7.5" fill="#2fb344" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="1994.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">38</text>
+<text x="824.0" y="1994.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 4 (nach dem Widerstand)</text>
+<text x="1000.0" y="1994.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 21, Reihe h</text>
+<text x="1220.0" y="1994.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 31</text>
+<circle cx="808" cy="2013.0" r="7.5" fill="#fb8c00" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="2013.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">39</text>
+<text x="824.0" y="2013.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 1 (nach dem Widerstand)</text>
+<text x="1000.0" y="2013.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 22, Reihe h</text>
+<text x="1220.0" y="2013.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 77</text>
+<circle cx="808" cy="2032.0" r="7.5" fill="#8d6e63" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="2032.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">40</text>
+<text x="824.0" y="2032.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 2 (nach dem Widerstand)</text>
+<text x="1000.0" y="2032.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 23, Reihe h</text>
+<text x="1220.0" y="2032.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 74</text>
+<circle cx="808" cy="2051.0" r="7.5" fill="#00acc1" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="2051.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">41</text>
+<text x="824.0" y="2051.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Port 2 Pin 9 (nach dem Widerstand)</text>
+<text x="1000.0" y="2051.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Steckbrett Spalte 24, Reihe h</text>
+<text x="1220.0" y="2051.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Nano 52</text>
+<circle cx="808" cy="2070.0" r="7.5" fill="#212121" stroke="#fff" stroke-width="1"/>
+<text x="808.0" y="2070.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle" dominant-baseline="central">42</text>
+<text x="824.0" y="2070.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">GND</text>
+<text x="1000.0" y="2070.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">DB9 Port 2 Pin 8</text>
+<text x="1220.0" y="2070.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">->  Schiene hinten GND, Spalte 28</text>
+
+<text x="40.0" y="2103.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Beide Ports direkt am Nano: je 1 kOhm in Reihe in jeder Signalleitung (Port 1 Spalten 5 bis 10, Port 2 Spalten 19 bis 24, ueber der Mittelrinne). Kein 74HC4050, keine externen Pull-ups (der Core nutzt Pull-ups im FPGA), DB9 Pin 7 und Pin 5 frei.</text>
+<text x="40.0" y="2121.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">Summer (Laufwerksgeraeusche): passiver Summer AC-1205G (BZ1), + ueber 47 Ohm an +5 V, - an den Kollektor von Q1 (NPN BC337). Basis von Q1 ueber 1 kOhm an Nano Pin 53, Emitter an GND.</text>
+<text x="40.0" y="2135.0" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="400" fill="#444444" text-anchor="start" dominant-baseline="central">D2 (1N4148) parallel zum Summer, Ring an +. BC337: flache Seite nach hinten (Richtung DB9), dann von vorn gesehen E-B-C von links nach rechts. Im F12-Menue: Settings > Drive Sounds = on, danach Save settings.</text>
+</svg>
