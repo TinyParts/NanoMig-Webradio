@@ -11,9 +11,19 @@ Projektseite: <https://github.com/TinyParts/NanoMig-Webradio>
 
 *English summary: see [README_EN.md](README_EN.md).*
 
+| Vollbild, dunkles Thema | Vollbild, helles Thema |
+|---|---|
+| ![Radio, dunkles Thema](docs/bilder/radio-dunkel.jpg) | ![Radio, helles Thema](docs/bilder/radio-hell.jpg) |
+| **Standby-Uhr** | **Fenster auf der Workbench** |
+| ![Standby-Uhr](docs/bilder/standby-uhr.jpg) | ![Radio auf der Workbench](docs/bilder/radio-workbench.jpg) |
+
+Die Bilder sind Fotos vom Bildschirm; Angaben zum eigenen Netz sind entfernt.
+
+Das Schwesterprojekt für den Raspberry Pi 4 mit Display: <https://github.com/TinyParts/Pi-Webradio>
+
 ## Was du bekommst
 
-- 53 Sender aus Österreich, Deutschland und der Schweiz in einer Textdatei auf der SD-Karte (`Radiosender.txt`), frei änderbar
+- 64 Sender aus Österreich, Deutschland und der Schweiz, darunter HTTPS-Sender, in einer Textdatei auf der SD-Karte (`Radiosender.txt`), frei änderbar
 - Programm „Radio": Senderliste mit Scrollbalken und Mausrad, Titelanzeige (Laufschrift),
   Pegelanzeige, Lautstärke, Mute, Mono/Stereo, Anzahl der Sender, Uhrzeit in der Kopfleiste und eine Standby-Uhr
   (große Uhr mit Datum, Sender und Titel nach 2 Minuten ohne Bedienung)
@@ -23,7 +33,7 @@ Projektseite: <https://github.com/TinyParts/NanoMig-Webradio>
 - **Zwei Darstellungen:** als Fenster auf der Workbench, oder als **eigenständiges Radio** (Diskette einlegen, Konfiguration wählen,
   Radio spielt, ohne Workbench) mit Vollbild-Oberfläche (640x256 mit 16 Farben, Länderkennzeichen, Pegel in Farbe)
 - Läuft parallel zu Spielen und zur Workbench, auch bei SD-Karten-Zugriffen (getestet: mehrere Minuten ohne Aussetzer)
-- Nur HTTP-Streams im MP3-Format (kein HTTPS)
+- HTTP- und **HTTPS**-Streams im MP3-Format (HTTPS mit TLS 1.2, aber **ohne Prüfung des Zertifikats**: der Datenverkehr ist verschlüsselt, ein gefälschter Server würde aber nicht erkannt)
 
 ## Voraussetzungen
 
@@ -43,7 +53,7 @@ Projektseite: <https://github.com/TinyParts/NanoMig-Webradio>
    ```
    Das ersetzt nur den Core am Anfang des Flash. Die Kickstart-ROMs weiter hinten bleiben unberührt.
 2. **Pico flashen:** Tang stromlos machen, **BOOTSEL** am Pico halten, Pico per USB an den PC, die Datei
-   `pico-firmware/release/fpga_companion_PICO2_radio_v5.uf2` auf das Laufwerk `RPI-RP2` kopieren.
+   `pico-firmware/release/fpga_companion_PICO2_radio_v6.uf2` auf das Laufwerk `RPI-RP2` kopieren.
    (Nie Pico-USB und Tang-Strom gleichzeitig anschließen.)
 3. **SD-Karte:**
    - `sd-card/Radiosender.txt` in das Hauptverzeichnis kopieren
@@ -107,9 +117,9 @@ AT - Hitradio Ö3 | http://orf-live.ors-shoutcast.at/oe3-q2a
 ```
 
 - Leere Zeilen und Zeilen mit `#` am Anfang werden ignoriert, Datei als **UTF-8** speichern
-- Nur `http://`-Adressen, MP3-Streams, bis zu **64** Sender, Namen bis 39 Zeichen (32 sichtbar)
+- `http://`- und `https://`-Adressen, MP3-Streams, bis zu **64** Sender, Namen bis 39 Zeichen (32 sichtbar)
 - Fehlt die Datei, nimmt der Pico eine eingebaute Liste
-- Die Adressen sind Beispiele und können sich ändern. Sender, die nur HTTPS anbieten, funktionieren nicht.
+- Die Adressen sind Beispiele und können sich ändern. Mit HTTPS-Sendern ist der freie Speicher des Pico knapp (ca. 21 KB gehen für TLS drauf). Bei Problemen einen anderen Sender wählen.
 
 ## Wie es funktioniert (Kurzfassung)
 
@@ -142,6 +152,7 @@ Der Chip ist danach zu etwa 99 % voll (Logik), das Timing wird eingehalten.
 2. `webradio-v1.4.33.patch` anwenden (`git apply`) und den Inhalt von `neue-dateien/src/` nach `src/` kopieren.
 3. Pico SDK ≥ 2.2 installieren. Die Firmware braucht ein neueres TinyUSB als das im SDK 2.3.1 mitgelieferte
    (`tuh_descriptor_get_device_local`): TinyUSB auf `master` und Pico-PIO-USB auf `main` aktualisieren.
+   Für HTTPS wird Mbed TLS aus dem Pico SDK gebraucht (Unterordner `lib/mbedtls`, bei `git clone --recurse-submodules` des SDK dabei).
 4. Bauen: `cmake -G Ninja -DBOARD=PICO2 ..` und `cmake --build .` im Ordner `src/rp2040/build`.
    `build_companion.bat` zeigt ein Beispiel für Windows (Pfad ohne Leerzeichen über ein virtuelles Laufwerk).
 

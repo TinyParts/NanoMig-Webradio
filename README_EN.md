@@ -11,9 +11,19 @@ Project page: <https://github.com/TinyParts/NanoMig-Webradio>
 
 *Deutsche Fassung: [README.md](README.md)*
 
+| Full screen, dark theme | Full screen, light theme |
+|---|---|
+| ![Radio, dark theme](docs/bilder/radio-dunkel.jpg) | ![Radio, light theme](docs/bilder/radio-hell.jpg) |
+| **Standby clock** | **Window on Workbench** |
+| ![Standby clock](docs/bilder/standby-uhr.jpg) | ![Radio on Workbench](docs/bilder/radio-workbench.jpg) |
+
+The pictures are photos of the screen; details of the home network have been removed.
+
+Sister project for the Raspberry Pi 4 with a display: <https://github.com/TinyParts/Pi-Webradio>
+
 ## Features
 
-- 53 German-language stations (AT, DE, CH) in a text file on the SD card (`Radiosender.txt`), freely editable
+- 64 German-language stations (AT, DE, CH), including HTTPS ones, in a text file on the SD card (`Radiosender.txt`), freely editable
 - Program "Radio": station list with scroll bar and mouse wheel, stream title (scrolling), level meter,
   volume, mute, mono/stereo, clock in the top bar and a standby clock (big clock with date, station and title after
   2 minutes without input; mouse, key or wheel brings the radio back, key `U` starts it at once)
@@ -24,7 +34,7 @@ Project page: <https://github.com/TinyParts/NanoMig-Webradio>
 - **Two modes:** window on Workbench, or **standalone radio** (insert the disk, select the configuration, it plays, no Workbench)
   with a full-screen UI (640x256, 16 colors, country badges, colored level meter)
 - Keeps playing while Workbench or games access the SD card
-- HTTP MP3 streams only (no HTTPS)
+- HTTP and **HTTPS** MP3 streams (HTTPS uses TLS 1.2 but does **not verify the server certificate**: traffic is encrypted, a forged server would not be detected)
 
 ## Requirements
 
@@ -36,7 +46,7 @@ with AT modem, and companion v1.4.33), your own Workbench installation (not incl
 1. Flash the core: `openFPGALoader -b tangnano20k -f core/release/NanoMig_PicoRadio_v0.18.fs`
    (replaces the core at the start of the flash; the Kickstart ROMs further back stay untouched).
 2. Flash the Pico: power the Tang off, hold BOOTSEL, connect the Pico to the PC, copy
-   `pico-firmware/release/fpga_companion_PICO2_radio_v5.uf2` to the `RPI-RP2` drive.
+   `pico-firmware/release/fpga_companion_PICO2_radio_v6.uf2` to the `RPI-RP2` drive.
    Never connect the Pico USB and Tang power at the same time.
 3. SD card: copy `sd-card/Radiosender.txt` to the root.
 4. Choose one of two ways:
@@ -54,7 +64,7 @@ with AT modem, and companion v1.4.33), your own Workbench installation (not incl
    and set `drive0=/sd/ADF/Amiga WebRadio Boot.adf`. Select that configuration: the Amiga boots from the disk and the radio plays.
    (If another disk was mounted in `drive0` before, select another configuration first, then this one.)
 
-The station file format is `Name | http://address`, one per line, UTF-8, up to 64 stations. Press `R` in the program to reload it.
+The station file format is `Name | http://address` or `Name | https://address`, one per line, UTF-8, up to 64 stations. Press `R` in the program to reload it.
 
 ## Build from source
 

@@ -37,7 +37,7 @@ Statusport TCP 7777 auf der Pico-IP (eine Zeile pro Sekunde: Zustand, Ringpuffer
 Pegelmeldungen, Titel). `tools/pico-dev/statuslog.py <Sekunden> <Datei>` schreibt sie mit.
 
 ## Stand 17.11.2026 (abgenommen)
-- Firmware `pico/fpga_companion_PICO2_radio_v5.uf2`, Core `fpga/NanoMig_PicoRadio_v0.18.fs`, Diskette `ADF/Amiga WebRadio.adf`
+- Firmware `pico/fpga_companion_PICO2_radio_v6.uf2`, Core `fpga/NanoMig_PicoRadio_v0.18.fs`, Diskette `ADF/Amiga WebRadio.adf`
   (ueber `drive1=` in `Workbench_3.1_Magic.amiga.ini`; `amiga.ini` startet diese Konfiguration, hotkey F1).
 - Senderliste: `Radiosender.txt` im SD-Hauptverzeichnis (`AT - Name | http://adresse`, 53 Sender, je Land alphabetisch),
   Master-Kopie `pico/Radiosender.txt`. Neu einlesen mit Taste R im Programm.
@@ -58,7 +58,7 @@ Pegelmeldungen, Titel). `tools/pico-dev/statuslog.py <Sekunden> <Datei>` schreib
 - Titeltexte: typografische UTF-8-Zeichen (Gedankenstrich, Apostroph, Anfuehrungszeichen, Auslassung) werden durch ASCII ersetzt.
 
 ## Stand 04.12.2026: Uhr und Standby
-- Firmware `pico/fpga_companion_PICO2_radio_v5.uf2`: Der SNTP-Client des Companions ruft in `sntp_set_system_time()` (mcu_hw.c)
+- Firmware `pico/fpga_companion_PICO2_radio_v6.uf2`: Der SNTP-Client des Companions ruft in `sntp_set_system_time()` (mcu_hw.c)
   `radio_time_set(utc, timezone)` auf. radio.c haelt die UTC-Zeit mit dem FreeRTOS-Tick weiter und rechnet Ortszeit =
   UTC + `[NTP] TIMEZONE` aus config.ini + EU-Sommerzeit (letzter Sonntag im Maerz bis Oktober, 01:00 UTC).
 - Neue Meldung an den Amiga: `C<HH:MM> <Wochentag 0=So> <TT.MM.JJJJ>`, z. B. `C21:05 5 04.12.2026`. Sie kommt beim Abonnieren
@@ -69,7 +69,7 @@ Pegelmeldungen, Titel). `tools/pico-dev/statuslog.py <Sekunden> <Datei>` schreib
   Mit aelterer Firmware (keine Meldung C) bleibt der Standby aus.
 
 ## Stand 04.12.2026: Lieblinge und Thema
-- Firmware `pico/fpga_companion_PICO2_radio_v5.uf2` (enthaelt die Uhr aus v4). Neue Befehle: `ATRF<n>` Liebling umschalten,
+- Firmware `pico/fpga_companion_PICO2_radio_v6.uf2` (enthaelt die Uhr aus v4). Neue Befehle: `ATRF<n>` Liebling umschalten,
   `ATRH<0|1>` Thema (0 dunkel, 1 hell). Neue Meldungen: `F<bits>` (eine Stelle 0/1 je Sender, in Listenreihenfolge) und `H<0|1>`;
   beide kommen beim Abonnieren (ATRA1) und nach jeder Aenderung.
 - Speicherort: `/Radio.ini` im SD-Hauptverzeichnis (`theme=0|1`, je Liebling eine Zeile `fav=<Sendername>`). Der Pico legt sie beim ersten Aendern an,
@@ -77,3 +77,15 @@ Pegelmeldungen, Titel). `tools/pico-dev/statuslog.py <Sekunden> <Datei>` schreib
 - Der Kern-FIFO zum Amiga fasst nur 15 Byte; lange Meldungen gehen deshalb in Stuecken.
 - Amiga-Programm: Stern rechts in der Senderzeile (Klick oder Taste F), Knopf „Lieblinge“ / Taste L filtert die Liste (Ansicht `viewN/viewAt/viewPos`),
   Knopf „Hell“/„Dunkel“ / Taste T wechselt die Palette (`modernPal` / `modernPalLight`). Mit aelterer Firmware sind die Knoepfe wirkungslos.
+
+## Stand 04.12.2026: HTTPS
+- Firmware `pico/fpga_companion_PICO2_radio_v6.uf2`: `radio.c` spricht jetzt auch `https://` (Mbed TLS 3.6.6 aus dem Pico SDK, nur TLS 1.2 Client, ECDHE-RSA/ECDSA mit AES-GCM/CBC,
+  SNI, **keine Zertifikatspruefung**, `MBEDTLS_SSL_VERIFY_NONE`). Konfiguration: `src/rp2040/radio_mbedtls_config.h` (neue Datei), im CMake ueber `PICO_MBEDTLS_CONFIG_FILE`.
+  Wichtig: Der Dateiname darf nicht `mbedtls_config.h` heissen, sonst wird die Standarddatei aus dem Mbed-TLS-Ordner gezogen.
+- Aufbau: `conn_t` kapselt Socket und TLS (`conn_start_tls`, `conn_send`, `conn_recv`, `conn_close`); `run_station()` waehlt per URL-Schema. Mbed TLS belegt Speicher ueber `tls_calloc/tls_free` im FreeRTOS-Heap
+  (`pvPortMalloc`). Der Net-Task hat 16 KB Stack (4096 Worte).
+- Speicher (gemessen, Heap 160 KB): HTTP-Sender ca. 29,5 KB frei, HTTPS-Sender ca. 8,5 KB frei, Tiefstwert beim Handshake 3,4 KB. Deshalb `configTOTAL_HEAP_SIZE` auf 176 KB:
+  danach HTTPS ca. 24 KB frei, Tiefstwert 19,7 KB, im Build 88,9 % des RAM belegt. Bei sehr langen Zertifikatsketten kann es trotzdem knapp werden.
+- Der Statusport (7777) zeigt zusaetzlich `min` (kleinster freier Heap seit dem Start) und `tls` (letzter Mbed-TLS-Fehler, 0 = keiner).
+- `Radiosender.txt` (64 Sender): neu u. a. 1LIVE, BR24, Bayern 1 Oberbayern, Bayern 2, SWR1, SWR4 BW, NDR 1 Niedersachsen, N-JOY, Oldie Antenne, Radio ffn, Mango Radio. Umleitungen mit langen Token-Adressen (ARD-Dispatcher) funktionieren.
+- Flash: ca. 1,0 MB (vorher 0,9 MB).

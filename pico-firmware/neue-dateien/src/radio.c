@@ -34,6 +34,12 @@
 #include "lwip/netdb.h"
 #include "lwip/netif.h"
 
+#include "mbedtls/ssl.h"
+#include "mbedtls/entropy.h"
+#include "mbedtls/ctr_drbg.h"
+#include "mbedtls/platform.h"
+#include "mbedtls/error.h"
+
 #define MINIMP3_ONLY_MP3
 #define MINIMP3_NO_SIMD
 #define MINIMP3_IMPLEMENTATION
@@ -109,7 +115,7 @@ static void load_defaults(void) {
   n_stations = n;
 }
 
-// Radiosender.txt: one station per line, "Name | http://address"; empty lines and lines starting with # are ignored
+// Radiosender.txt: one station per line, "Name | http(s)://address"; empty lines and lines starting with # are ignored
 static char list_file[12288];
 static struct station list_tmp[MAX_STATIONS];
 
@@ -198,7 +204,7 @@ static int load_station_file(void) {
     *bar = 0;
     char *name = trim(line);
     char *url = trim(bar + 1);
-    if(!*name || strncasecmp(url, "http://", 7) != 0) continue;
+    if(!*name || (strncasecmp(url, "http://", 7) != 0 && strncasecmp(url, "https://", 8) != 0)) continue;
     if(strlen(url) >= STATION_URL_MAX) continue;                  // too long, skip
     strncpy(list_tmp[n].name, name, STATION_NAME_MAX-1); list_tmp[n].name[STATION_NAME_MAX-1] = 0;
     // do not cut a UTF-8 character in half
@@ -359,6 +365,92 @@ static bool feed(const uint8_t *p, int n) {
   return true;
 }
 
+/* ------------------------------------------------------------------ https (TLS 1.2, no certificate check) */
+void *tls_calloc(size_t n, size_t sz) {
+  void *p = pvPortMalloc(n * sz);
+  if(p) memset(p, 0, n * sz);
+  return p;
+}
+void tls_free(void *p) { if(p) vPortFree(p); }
+
+typedef struct {
+  int fd;
+  bool tls;
+  mbedtls_ssl_context ssl;
+  mbedtls_ssl_config conf;
+  mbedtls_entropy_context ent;
+  mbedtls_ctr_drbg_context drbg;
+} conn_t;
+static conn_t cn;
+static volatile uint32_t st_heap_min = 0xFFFFFFFF;     // lowest free FreeRTOS heap seen while a TLS connection was open
+static volatile int st_tls_err;                        // last mbedtls error (0 = none)
+
+static void heap_note(void) {
+  uint32_t m = (uint32_t)xPortGetMinimumEverFreeHeapSize();
+  if(m < st_heap_min) st_heap_min = m;
+}
+
+static int tls_bio_send(void *ctx, const unsigned char *buf, size_t len) {
+  int n = lwip_send(*(int *)ctx, buf, len, 0);
+  return n < 0 ? MBEDTLS_ERR_SSL_INTERNAL_ERROR : n;
+}
+static int tls_bio_recv(void *ctx, unsigned char *buf, size_t len) {
+  int n = lwip_recv(*(int *)ctx, buf, len, 0);
+  if(n > 0) return n;
+  if(n == 0) return MBEDTLS_ERR_SSL_CONN_EOF;
+  return MBEDTLS_ERR_SSL_WANT_READ;                    // receive timeout
+}
+
+static void conn_close(conn_t *c) {
+  if(c->tls) {
+    mbedtls_ssl_free(&c->ssl); mbedtls_ssl_config_free(&c->conf);
+    mbedtls_ctr_drbg_free(&c->drbg); mbedtls_entropy_free(&c->ent);
+    c->tls = false;
+  }
+  if(c->fd >= 0) lwip_close(c->fd);
+  c->fd = -1;
+}
+
+// TLS handshake on an already connected socket; false on failure
+static bool conn_start_tls(conn_t *c, const char *host, uint32_t gen) {
+  int r;
+  mbedtls_ssl_init(&c->ssl); mbedtls_ssl_config_init(&c->conf);
+  mbedtls_entropy_init(&c->ent); mbedtls_ctr_drbg_init(&c->drbg);
+  c->tls = true;
+  if((r = mbedtls_ctr_drbg_seed(&c->drbg, mbedtls_entropy_func, &c->ent, (const unsigned char *)"radio", 5)) != 0) goto fail;
+  if((r = mbedtls_ssl_config_defaults(&c->conf, MBEDTLS_SSL_IS_CLIENT, MBEDTLS_SSL_TRANSPORT_STREAM, MBEDTLS_SSL_PRESET_DEFAULT)) != 0) goto fail;
+  mbedtls_ssl_conf_authmode(&c->conf, MBEDTLS_SSL_VERIFY_NONE);
+  mbedtls_ssl_conf_rng(&c->conf, mbedtls_ctr_drbg_random, &c->drbg);
+  if((r = mbedtls_ssl_setup(&c->ssl, &c->conf)) != 0) goto fail;
+  mbedtls_ssl_set_hostname(&c->ssl, host);
+  mbedtls_ssl_set_bio(&c->ssl, &c->fd, tls_bio_send, tls_bio_recv, NULL);
+  for(int i = 0; i < 60 && !aborted(gen); i++) {       // up to 30 s
+    r = mbedtls_ssl_handshake(&c->ssl);
+    heap_note();
+    if(r == 0) { debugf("radio: tls ok (%s)", mbedtls_ssl_get_ciphersuite(&c->ssl)); return true; }
+    if(r != MBEDTLS_ERR_SSL_WANT_READ && r != MBEDTLS_ERR_SSL_WANT_WRITE) break;
+  }
+fail:
+  st_tls_err = r;
+  { char eb[80]; mbedtls_strerror(r, eb, sizeof(eb)); debugf("radio: tls failed -0x%x %s", -r, eb); }
+  return false;
+}
+
+static int conn_send(conn_t *c, const void *buf, int len) {
+  if(!c->tls) return lwip_send(c->fd, buf, len, 0);
+  int r;
+  do { r = mbedtls_ssl_write(&c->ssl, buf, len); } while(r == MBEDTLS_ERR_SSL_WANT_WRITE || r == MBEDTLS_ERR_SSL_WANT_READ);
+  return r;
+}
+// >0 bytes, 0 = closed, <0 = timeout
+static int conn_recv(conn_t *c, void *buf, int len) {
+  if(!c->tls) return lwip_recv(c->fd, buf, len, 0);
+  int r = mbedtls_ssl_read(&c->ssl, buf, len);
+  if(r > 0) return r;
+  if(r == MBEDTLS_ERR_SSL_WANT_READ || r == MBEDTLS_ERR_SSL_WANT_WRITE) return -1;
+  return 0;
+}
+
 /* ------------------------------------------------------------------ net task */
 static uint8_t net_tmp[1460];
 static char net_hdr[1536];
@@ -367,7 +459,8 @@ static char net_hdr[1536];
 static void run_station(int st, uint32_t gen) {
   char url[300];
   strncpy(url, stations[st].url, sizeof(url)-1); url[sizeof(url)-1] = 0;
-  int fd = -1;
+  conn_t *c = &cn;
+  c->fd = -1; c->tls = false;
   char *body = NULL;
   int blen = 0;
 
@@ -377,10 +470,11 @@ static void run_station(int st, uint32_t gen) {
   ss.gen = gen;
 
   for(int hop=0; hop<5 && !aborted(gen); hop++) {
-    if(strncmp(url, "http://", 7) != 0) { debugf("radio: only http urls (%s)", url); return; }
+    bool https = strncmp(url, "https://", 8) == 0;
+    if(!https && strncmp(url, "http://", 7) != 0) { debugf("radio: only http(s) urls (%s)", url); return; }
 
-    char host[100]; char port[8] = "80"; const char *path = "/";
-    const char *h = url + 7;
+    char host[100]; char port[8]; strcpy(port, https ? "443" : "80"); const char *path = "/";
+    const char *h = url + (https ? 8 : 7);
     size_t hl = 0;
     while(h[hl] && h[hl] != '/' && h[hl] != ':' && hl < sizeof(host)-1) { host[hl] = h[hl]; hl++; }
     host[hl] = 0;
@@ -398,33 +492,35 @@ static void run_station(int st, uint32_t gen) {
     hints.ai_socktype = SOCK_STREAM;
     if(lwip_getaddrinfo(host, port, &hints, &res) != 0 || !res) { debugf("radio: dns failed for %s", host); set_err("Sender nicht gefunden"); return; }
 
-    fd = lwip_socket(res->ai_family, res->ai_socktype, 0);
-    if(fd < 0) { lwip_freeaddrinfo(res); return; }
+    c->fd = lwip_socket(res->ai_family, res->ai_socktype, 0);
+    if(c->fd < 0) { lwip_freeaddrinfo(res); return; }
+    int fd = c->fd;
     struct timeval tv = { .tv_sec = 0, .tv_usec = 500000 };
     lwip_setsockopt(fd, SOL_SOCKET, SO_RCVTIMEO, &tv, sizeof(tv));
     if(lwip_connect(fd, res->ai_addr, res->ai_addrlen) != 0) {
       debugf("radio: connect failed"); set_err("Keine Verbindung");
-      lwip_freeaddrinfo(res); lwip_close(fd); return;
+      lwip_freeaddrinfo(res); conn_close(c); return;
     }
     lwip_freeaddrinfo(res);
+    if(https && !conn_start_tls(c, host, gen)) { set_err("TLS-Fehler"); conn_close(c); return; }
 
     int rl = snprintf(net_hdr, sizeof(net_hdr),
         "GET %s HTTP/1.0\r\nHost: %s\r\nUser-Agent: AmigaRadio/1.0\r\nIcy-MetaData: 1\r\nConnection: close\r\n\r\n",
         path, host);
-    lwip_send(fd, net_hdr, rl, 0);
+    conn_send(c, net_hdr, rl);
 
     // read the headers
     int got = 0, idle = 0;
     body = NULL;
     while(got < (int)sizeof(net_hdr)-1 && !aborted(gen)) {
-      int n = lwip_recv(fd, net_hdr + got, sizeof(net_hdr)-1-got, 0);
+      int n = conn_recv(c, net_hdr + got, sizeof(net_hdr)-1-got);
       if(n > 0) {
         got += n; net_hdr[got] = 0; idle = 0;
         char *e = strstr(net_hdr, "\r\n\r\n");
         if(e) { body = e + 4; blen = got - (int)(body - net_hdr); *e = 0; break; }
       } else if(n == 0 || ++idle > 16) break;
     }
-    if(!body) { debugf("radio: no response"); set_err("Keine Antwort"); lwip_close(fd); return; }
+    if(!body) { debugf("radio: no response"); set_err("Keine Antwort"); conn_close(c); return; }
 
     int status = 0;
     if(strncmp(net_hdr, "ICY 200", 7) == 0) status = 200;
@@ -432,18 +528,18 @@ static void run_station(int st, uint32_t gen) {
 
     if(status >= 300 && status < 400) {
       const char *loc = hdr_value(net_hdr, "location:");
-      if(!loc) { lwip_close(fd); return; }
+      if(!loc) { conn_close(c); return; }
       size_t ll = strcspn(loc, "\r\n");
       if(ll >= sizeof(url)) ll = sizeof(url)-1;
       memcpy(url, loc, ll); url[ll] = 0;
-      lwip_close(fd); fd = -1; body = NULL;
+      conn_close(c); body = NULL;
       continue;                        // follow the redirect
     }
     if(status != 200) {
       char m[32];
       debugf("radio: http status %d", status);
       snprintf(m, sizeof(m), "HTTP-Status %d", status); set_err(m);
-      lwip_close(fd); return;
+      conn_close(c); return;
     }
 
     const char *mi = hdr_value(net_hdr, "icy-metaint:");
@@ -458,25 +554,25 @@ static void run_station(int st, uint32_t gen) {
     }
     break;
   }
-  if(fd < 0 || !body || aborted(gen)) { if(fd >= 0) lwip_close(fd); return; }
+  if(c->fd < 0 || !body || aborted(gen)) { conn_close(c); return; }
 
   debugf("radio: streaming %s (metaint %d)", stations[st].name, ss.metaint);
   st_connects++;
   strcpy(st_msg, "streaming");
   playing_station = st;
 
-  if(blen > 0 && !feed((const uint8_t *)body, blen)) { lwip_close(fd); return; }
+  if(blen > 0 && !feed((const uint8_t *)body, blen)) { conn_close(c); return; }
 
   int idle = 0;
   while(!aborted(gen)) {
-    int n = lwip_recv(fd, net_tmp, sizeof(net_tmp), 0);
+    int n = conn_recv(c, net_tmp, sizeof(net_tmp));
     if(n > 0) {
       idle = 0;
       if(!feed(net_tmp, n)) break;
     } else if(n == 0) break;
     else if(++idle > 24) { debugf("radio: stream stalled"); set_err("Stream haengt"); break; }   // 12 s without data
   }
-  lwip_close(fd);
+  conn_close(c);
   debugf("radio: connection closed");
 }
 
@@ -632,10 +728,10 @@ static void radio_status_task(__attribute__((unused)) void *parms) {
       char line[320];
       uint32_t nb = st_netbytes, fr = st_frames;
       int n = snprintf(line, sizeof(line),
-        "%s | station %d | ring %u | fifo free %u | net %u B/s | frames %u/s | connects %u | heap free %u | at cmds %u dropped %u last [%s|%s|%s] | meter ok %u fail %u maxgap %u ms | title: %s\n",
+        "%s | station %d | ring %u | fifo free %u | net %u B/s | frames %u/s | connects %u | heap free %u min %u tls %d | at cmds %u dropped %u last [%s|%s|%s] | meter ok %u fail %u maxgap %u ms | title: %s\n",
         st_msg, (int)req_station, (unsigned)ring_fill(), (unsigned)sys_audio_space(),
         (unsigned)(nb - last_bytes), (unsigned)(fr - last_frames), (unsigned)st_connects,
-        (unsigned)xPortGetFreeHeapSize(), (unsigned)at_wifi_commands(), (unsigned)at_wifi_dropped(),
+        (unsigned)xPortGetFreeHeapSize(), (unsigned)xPortGetMinimumEverFreeHeapSize(), st_tls_err, (unsigned)at_wifi_commands(), (unsigned)at_wifi_dropped(),
         at_wifi_last_command((int)at_wifi_commands()-1), at_wifi_last_command((int)at_wifi_commands()-2),
         at_wifi_last_command((int)at_wifi_commands()-3),
         (unsigned)m_ok, (unsigned)m_fail, (unsigned)m_gap_max, title);
@@ -837,7 +933,7 @@ static void radio_ctl_task(__attribute__((unused)) void *parms) {
 /* ------------------------------------------------------------------ public interface */
 void radio_init(void) {
   load_defaults();
-  xTaskCreate(radio_net_task, "radio net", 2048, NULL, 3, NULL);
+  xTaskCreate(radio_net_task, "radio net", 4096, NULL, 3, NULL);
   xTaskCreate(radio_dec_task, "radio dec", 6144, NULL, 3, NULL);
   xTaskCreate(radio_status_task, "radio dbg", 1024, NULL, 2, NULL);
   xTaskCreate(radio_ctl_task, "radio ctl", 1536, NULL, 2, NULL);

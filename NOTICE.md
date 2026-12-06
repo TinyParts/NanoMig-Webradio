@@ -18,6 +18,7 @@ beim Weitergeben beachten muss. Es ist keine Rechtsberatung.
 | Bestandteil | Lizenz | Hinweis |
 |---|---|---|
 | Pico SDK, lwIP, TinyUSB, Pico-PIO-USB, FreeRTOS, FatFS, u8g2 | BSD/MIT-artig | |
+| Mbed TLS 3.6.6 (im Pico SDK enthalten, fuer HTTPS) | Apache-2.0 oder GPL-2.0-or-later | wird beim Bauen eingebunden, kein Quelltext im Paket |
 | **minimp3** (lieff) | CC0 | im Paket enthalten (`minimp3.h`) |
 | **BTstack** (BlueKitchen) | eigene Lizenz: **frei nur für nicht-kommerzielle Nutzung** | Die Firmware enthält den Bluetooth-Stack. Für kostenlose Weitergabe ist das in Ordnung. Wer die Firmware kommerziell einsetzt oder verkauft, braucht eine Lizenz von BlueKitchen. |
 | **CYW43-WLAN-Firmware** (im Pico SDK) | Lizenz von Raspberry Pi / Infineon: Nutzung nur mit Chips von Raspberry Pi | In der fertigen `.uf2`-Datei enthalten. Beim Pico 2 W ist das der Fall. |
